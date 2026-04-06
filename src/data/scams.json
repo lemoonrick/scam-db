@@ -1,0 +1,386 @@
+[
+  {
+    "id": "1",
+    "slug": "phishing-email",
+    "title": "Phishing Email",
+    "category": "Phishing",
+    "severity": "high",
+    "short_description": "Fraudulent emails disguised as legitimate institutions to steal your login credentials and personal data.",
+    "how_it_works": "Phishing emails are crafted to look almost identical to messages from banks, government agencies, e-commerce platforms, or popular services like Google and Netflix. Scammers send mass emails with urgent subject lines like 'Your account has been compromised' or 'Immediate action required.' The email contains a link that takes you to a fake website that mirrors the real one. When you enter your credentials, they go straight to the attacker. Modern phishing attacks are highly sophisticated — logos, fonts, and even sender domains are spoofed to appear genuine. Some emails include malware attachments disguised as invoices or shipping notices that install keyloggers on your device.",
+    "red_flags": [
+      "Urgent language pressuring you to act immediately",
+      "Sender email domain is slightly misspelled (e.g., support@paypa1.com)",
+      "Generic greetings like 'Dear Customer' instead of your name",
+      "Links that show a different URL when you hover over them",
+      "Requests for passwords, OTPs, or card numbers via email",
+      "Unexpected emails about accounts you didn't create or orders you didn't place"
+    ],
+    "what_to_do": [
+      "Never click links in suspicious emails — go directly to the website by typing the URL",
+      "Report the phishing email to your email provider and the impersonated organization",
+      "If you accidentally entered credentials, change your password immediately and enable 2FA",
+      "Run a malware scan if you downloaded any attachment",
+      "Check your account for unauthorized activity"
+    ],
+    "reported_cases": 3400,
+    "tags": ["email", "credentials", "identity theft", "password", "online"]
+  },
+  {
+    "id": "2",
+    "slug": "romance-scam",
+    "title": "Romance Scam",
+    "category": "Romance",
+    "severity": "high",
+    "short_description": "Fake romantic relationships built over weeks or months to emotionally manipulate victims into sending money.",
+    "how_it_works": "Romance scammers create fake profiles on dating apps, social media, or even LinkedIn using stolen photos of attractive people — often models or military personnel. They invest significant time building an emotional connection with their target, sometimes communicating daily for weeks or months. Once trust is established, a crisis emerges: a medical emergency, a business deal gone wrong, a plane ticket to visit you. The ask for money starts small and escalates. Victims often send tens of thousands of rupees before realizing the person never existed. These operations are frequently run by organized crime syndicates, sometimes using multiple characters to work a single victim.",
+    "red_flags": [
+      "Profile photos look too perfect — reverse image search often reveals stock photos",
+      "They can never video call, always have excuses (bad connection, camera broken)",
+      "They fall in love unusually fast and use excessive flattery",
+      "They work abroad in high-status roles like military, oil rig, or UN worker",
+      "Any request for money, gift cards, or cryptocurrency",
+      "They discourage you from telling friends or family about the relationship"
+    ],
+    "what_to_do": [
+      "Reverse image search any profile photos immediately",
+      "Never send money, gift cards, or cryptocurrency to someone you haven't met in person",
+      "Talk to a trusted friend or family member about the relationship",
+      "Report the profile to the platform and to your local cybercrime authority",
+      "If you've sent money, contact your bank immediately to attempt a reversal"
+    ],
+    "reported_cases": 1890,
+    "tags": ["dating", "emotional manipulation", "money transfer", "social media", "trust"]
+  },
+  {
+    "id": "3",
+    "slug": "tech-support-scam",
+    "title": "Tech Support Scam",
+    "category": "Tech Support",
+    "severity": "high",
+    "short_description": "Fake Microsoft or Apple alerts claiming your computer is infected, tricking you into paying for fake fixes.",
+    "how_it_works": "A pop-up suddenly fills your screen, warning that your computer is infected with a virus and that you must call a toll-free number immediately. The number connects you to a scammer posing as a Microsoft or Apple technician. They ask to remotely access your computer using tools like AnyDesk or TeamViewer. Once they have access, they pretend to find threats, show you alarming-looking system logs, and pressure you into paying hundreds for fake repair services or protection plans. Often, while they have access, they are actually installing malware, accessing your banking apps, or stealing saved passwords. Elderly users are disproportionately targeted.",
+    "red_flags": [
+      "Unsolicited pop-ups claiming to be from Microsoft, Apple, or your antivirus",
+      "Phone numbers displayed in alarming alerts — legitimate companies don't work this way",
+      "Any request to install remote access software",
+      "Pressure to pay immediately via gift cards, wire transfer, or crypto",
+      "Claims that your IP address or license key has been stolen"
+    ],
+    "what_to_do": [
+      "Close the pop-up — press Alt+F4, or force-quit your browser",
+      "Never call numbers shown in pop-up warnings",
+      "Never allow remote access to someone who contacted you first",
+      "Run a legitimate antivirus scan (Windows Defender or Malwarebytes)",
+      "If you gave them access, change all passwords and contact your bank"
+    ],
+    "reported_cases": 2150,
+    "tags": ["computer", "remote access", "Microsoft", "Apple", "pop-up", "software"]
+  },
+  {
+    "id": "4",
+    "slug": "investment-fraud",
+    "title": "Investment Fraud",
+    "category": "Financial",
+    "severity": "high",
+    "short_description": "Fake investment platforms promising extraordinary returns on crypto, stocks, or forex to steal your capital.",
+    "how_it_works": "Investment fraud has exploded with the rise of cryptocurrency. Scammers build professional-looking platforms with real-time dashboards showing your profits growing. They recruit victims via social media, WhatsApp groups, or through someone you trust. Initial small investments appear to succeed — you can even withdraw a little profit at first, which is designed to build confidence. When you invest a large amount, the platform either disappears overnight or invents excuses why you cannot withdraw. Some scams are run as Ponzi schemes where early investors are paid using funds from newer ones, until the whole structure collapses.",
+    "red_flags": [
+      "Guaranteed high returns with zero risk — no legitimate investment can promise this",
+      "Pressure to invest quickly before a limited opportunity closes",
+      "Platform not registered with SEBI, AMFI, or other financial regulators",
+      "Recruiters who earn commission for bringing in new investors",
+      "Withdrawal requests met with delays, fees, or complete silence",
+      "Communication only via Telegram or WhatsApp, never formal channels"
+    ],
+    "what_to_do": [
+      "Verify any investment platform on SEBI's registered entities list",
+      "Never invest more than you can afford to lose in any unverified platform",
+      "Report to SEBI, RBI, or your local cybercrime police with all evidence",
+      "Do not pay any release fees or taxes to withdraw — this is a further scam",
+      "Consult a licensed financial advisor before any significant investment"
+    ],
+    "reported_cases": 5200,
+    "tags": ["crypto", "stocks", "forex", "ponzi", "money", "returns", "SEBI"]
+  },
+  {
+    "id": "5",
+    "slug": "job-offer-scam",
+    "title": "Fake Job Offer",
+    "category": "Employment",
+    "severity": "medium",
+    "short_description": "Fraudulent job listings that collect personal information or upfront fees from unsuspecting job seekers.",
+    "how_it_works": "Fake job offers appear on legitimate job boards like LinkedIn, Indeed, or Naukri, or arrive via WhatsApp and email. The listings offer high-paying remote work with minimal qualifications. After an easy interview (often just a WhatsApp chat), you receive an offer letter from what looks like a real company. Then come the traps: a registration fee, a training kit purchase, or a request for your Aadhaar, PAN, and bank details for payroll processing. Some scams involve task-based jobs where you are asked to like videos or rate products and paid small initial amounts to build trust before being scammed for a larger sum.",
+    "red_flags": [
+      "Any upfront payment required for registration, training, or equipment",
+      "Extremely high salary for vague or minimal work",
+      "Interview conducted entirely over WhatsApp or Telegram with no video",
+      "Offer letter from a company with no verifiable online presence",
+      "Request for full bank account details, Aadhaar, or PAN before formal onboarding",
+      "Urgency to accept the offer within hours"
+    ],
+    "what_to_do": [
+      "Research the company independently — look up their official website and LinkedIn",
+      "Never pay money to get a job — no legitimate employer asks for this",
+      "Verify the job listing exists on the company's official careers page",
+      "Report fake listings to the job platform and to cybercrime.gov.in",
+      "Don't share sensitive documents until you've verified the employer thoroughly"
+    ],
+    "reported_cases": 3100,
+    "tags": ["job", "employment", "LinkedIn", "WhatsApp", "registration fee", "identity"]
+  },
+  {
+    "id": "6",
+    "slug": "lottery-prize-scam",
+    "title": "Lottery and Prize Scam",
+    "category": "Financial",
+    "severity": "medium",
+    "short_description": "Fake winning notifications that demand fees or taxes before releasing a prize that never existed.",
+    "how_it_works": "You receive a message, email, or even a physical letter claiming you've won a lottery, prize draw, or competition you never entered. The prize is often a large cash sum, an iPhone, or a car. To claim it, you are asked to pay a processing fee, customs duty, or release tax. Each payment unlocks another fee. The prize never arrives. These scams exploit the psychological rush of unexpected good fortune and the sunk cost fallacy. Some variants impersonate KBC (Kaun Banega Crorepati), government schemes, or international lotteries.",
+    "red_flags": [
+      "Winning a lottery or competition you never entered",
+      "Any request for payment to release your prize",
+      "Urgency — you must claim within 24-48 hours or forfeit",
+      "Communication via unofficial Gmail or Yahoo addresses",
+      "The prize authority asks for personal and bank details upfront",
+      "Impersonation of KBC, government schemes, or well-known brands"
+    ],
+    "what_to_do": [
+      "Understand that legitimate lotteries never require you to pay fees to claim winnings",
+      "Do not share any personal or financial details",
+      "Block and report the sender",
+      "Inform family members, especially older relatives who are common targets",
+      "Report to the National Cyber Crime Reporting Portal at cybercrime.gov.in"
+    ],
+    "reported_cases": 2800,
+    "tags": ["lottery", "prize", "KBC", "WhatsApp", "winning", "fee"]
+  },
+  {
+    "id": "7",
+    "slug": "sim-swap-scam",
+    "title": "SIM Swap Fraud",
+    "category": "Identity Theft",
+    "severity": "high",
+    "short_description": "Criminals port your mobile number to a new SIM to bypass OTP-based security and drain your bank accounts.",
+    "how_it_works": "A SIM swap attack is one of the most technically sophisticated scams targeting everyday people. The attacker first collects your personal data through phishing, data breaches, or social engineering. They then visit a mobile store or call your carrier, impersonate you, and request that your number be transferred to a new SIM. Once successful, your phone loses signal. The attacker now receives all your OTPs and can reset passwords for your email, bank accounts, and UPI apps. Within minutes, accounts can be emptied. Victims often don't realize what happened until they notice their phone has no service.",
+    "red_flags": [
+      "Your phone suddenly loses all network signal without explanation",
+      "You stop receiving calls and SMS messages unexpectedly",
+      "You receive alerts about a SIM change you didn't initiate",
+      "Unknown login alerts or password reset emails you didn't request",
+      "Someone asking for your Aadhaar number, date of birth, or carrier details over phone"
+    ],
+    "what_to_do": [
+      "If your phone loses signal, call your carrier immediately from another device",
+      "Enable SIM lock or port protection with your mobile carrier",
+      "Use authenticator apps (Google Authenticator, Authy) instead of SMS OTP where possible",
+      "Alert your bank immediately if you suspect a SIM swap has occurred",
+      "File a police complaint and contact TRAI's grievance portal"
+    ],
+    "reported_cases": 1450,
+    "tags": ["SIM", "OTP", "mobile", "bank", "identity", "UPI", "telecom"]
+  },
+  {
+    "id": "8",
+    "slug": "upi-payment-scam",
+    "title": "UPI Payment Scam",
+    "category": "Financial",
+    "severity": "high",
+    "short_description": "Fraudsters trick UPI users into scanning fake QR codes or approving payment requests disguised as money receipts.",
+    "how_it_works": "UPI scams exploit one fundamental confusion: entering your PIN to receive money is actually how you send it. Scammers pose as buyers on OLX or Quikr, or as someone who accidentally sent you money. They send a payment request through PhonePe, Google Pay, or Paytm and tell you to enter your PIN to accept the money. You enter your PIN and money leaves your account. In QR code variants, victims are sent a code to scan to receive payment — but QR codes on UPI can only initiate payments, never receive them. Social engineering is the core mechanic: urgency, authority, and confusion are weaponized.",
+    "red_flags": [
+      "Anyone asking you to enter your UPI PIN to receive money — this is never required",
+      "Incoming collect requests from unknown UPI IDs",
+      "QR codes sent via WhatsApp or SMS to receive a payment",
+      "Buyer on OLX or Quikr sending multiple small payment requests to test before a large one",
+      "Caller claiming to be from your bank asking to verify UPI details"
+    ],
+    "what_to_do": [
+      "Remember: you only need your PIN to send money, never to receive it",
+      "Decline all collect requests from unknown numbers",
+      "Never scan QR codes sent by strangers to receive money",
+      "Report fraud immediately via the UPI app's support and your bank's helpline",
+      "File a complaint at cybercrime.gov.in or call 1930 (National Cybercrime Helpline)"
+    ],
+    "reported_cases": 6700,
+    "tags": ["UPI", "PhonePe", "GPay", "Paytm", "QR code", "OLX", "payment"]
+  },
+  {
+    "id": "9",
+    "slug": "parcel-courier-scam",
+    "title": "Fake Parcel / Courier Scam",
+    "category": "Phishing",
+    "severity": "medium",
+    "short_description": "Fake delivery notifications trick you into paying customs fees or revealing personal data for parcels you never ordered.",
+    "how_it_works": "With the boom in online shopping, courier scams have become extremely effective. You receive an SMS or WhatsApp message claiming a parcel is awaiting delivery but requires a small customs or re-delivery fee. The link leads to a convincing fake page for FedEx, DHL, India Post, or Amazon. When you pay the fee, you hand over your card details, which are then used for much larger unauthorized transactions. Other variants claim your parcel contains contraband and a police officer calls threatening arrest unless you pay a fine — this is the digital arrest scam that has gained widespread attention in India.",
+    "red_flags": [
+      "Unexpected delivery notifications for parcels you didn't order",
+      "Links in SMS or WhatsApp messages leading to payment pages",
+      "Requests for card details or OTP to pay a small delivery fee",
+      "Calls claiming a parcel in your name contains illegal items",
+      "Threats of arrest or legal action unless you pay immediately",
+      "Sender numbers that are international or don't match official courier numbers"
+    ],
+    "what_to_do": [
+      "Always track parcels only through the official courier website, not SMS links",
+      "Legitimate customs fees are never paid via links sent on WhatsApp",
+      "Hang up on any caller threatening arrest for a parcel — police don't work this way",
+      "Do not engage; block and report the number",
+      "Report digital arrest scams to cybercrime.gov.in immediately"
+    ],
+    "reported_cases": 4100,
+    "tags": ["courier", "parcel", "DHL", "FedEx", "customs", "delivery", "digital arrest"]
+  },
+  {
+    "id": "10",
+    "slug": "aadhaar-pan-fraud",
+    "title": "Aadhaar / PAN Card Fraud",
+    "category": "Identity Theft",
+    "severity": "high",
+    "short_description": "Criminals misuse your Aadhaar or PAN to open bank accounts, take loans, or file fake tax returns in your name.",
+    "how_it_works": "Your Aadhaar and PAN numbers are gateways to your financial and civic identity in India. Scammers obtain these through phishing, data leaks, fake KYC calls, or by purchasing data from corrupt insiders. With your details, they can open bank accounts for money laundering, apply for instant personal loans through digital lending apps, or file fraudulent income tax returns to claim refunds. Victims often discover the fraud only when they apply for a loan themselves and find their credit score destroyed, or receive notices from the Income Tax department.",
+    "red_flags": [
+      "Calls asking to update or verify your Aadhaar for banking or government schemes",
+      "Unsolicited OTPs for Aadhaar authentication you didn't trigger",
+      "Unexpected loan approval alerts or CIBIL score changes",
+      "Income Tax notices for returns you never filed",
+      "SIM cards or bank accounts active in your name that you didn't open"
+    ],
+    "what_to_do": [
+      "Lock your Aadhaar biometrics via the UIDAI website or mAadhaar app when not in use",
+      "Check your Aadhaar authentication history on the UIDAI portal regularly",
+      "Monitor your CIBIL score every few months for unauthorized credit activity",
+      "Never share Aadhaar or PAN details over phone or unverified websites",
+      "Report misuse to UIDAI (1947), cybercrime.gov.in, and the Income Tax department"
+    ],
+    "reported_cases": 3800,
+    "tags": ["Aadhaar", "PAN", "identity", "KYC", "loan", "tax", "UIDAI"]
+  },
+  {
+    "id": "11",
+    "slug": "scholarship-education-scam",
+    "title": "Fake Scholarship Scam",
+    "category": "Education",
+    "severity": "medium",
+    "short_description": "Fraudulent scholarships targeting students and parents with fake government scheme names to extract registration fees.",
+    "how_it_works": "Fake scholarship scams are particularly cruel because they target students and families who genuinely need financial support. Scammers send messages or make calls claiming the recipient has been selected for a government or private scholarship. The scheme often uses names similar to real government programs like PM Scholarship or NSP. To process the scholarship, victims are asked to pay a small registration fee or processing charge. Some variants collect bank account details to transfer the scholarship amount, then use them for fraudulent transactions.",
+    "red_flags": [
+      "Scholarship notifications via WhatsApp or informal SMS",
+      "Any fee required to apply for or receive a scholarship",
+      "Scheme names that sound like but are not exact government programs",
+      "Requests for bank account details to deposit the scholarship",
+      "No official government website or application portal mentioned",
+      "Pressure to complete payment quickly before the scheme closes"
+    ],
+    "what_to_do": [
+      "Verify all scholarships on the National Scholarship Portal: scholarships.gov.in",
+      "Legitimate government scholarships never require payment",
+      "Cross-check with your school or college administration before applying",
+      "Report fake scholarship messages to cybercrime.gov.in",
+      "Educate younger siblings and peers about these scams"
+    ],
+    "reported_cases": 1600,
+    "tags": ["scholarship", "education", "students", "government", "PM scholarship", "NSP"]
+  },
+  {
+    "id": "12",
+    "slug": "electricity-bill-scam",
+    "title": "Electricity Bill Scam",
+    "category": "Utility",
+    "severity": "medium",
+    "short_description": "Fake electricity disconnection threats via SMS or WhatsApp forcing you to make immediate payments through unofficial channels.",
+    "how_it_works": "You receive an SMS or WhatsApp message claiming your electricity connection will be disconnected tonight due to an unpaid bill. The message provides a mobile number to call or a payment link. When you call, a convincing electricity department employee asks for your consumer number and then asks you to pay via UPI or by sharing card details. Sometimes they send a QR code or a payment link. If you pay, the money goes directly to the scammer. The threat of immediate disconnection creates enough panic to bypass rational judgment.",
+    "red_flags": [
+      "Disconnection threats via WhatsApp or informal SMS — electricity boards use official channels",
+      "Mobile numbers provided for payments instead of official helpline numbers",
+      "Requests to pay via personal UPI IDs rather than official government portals",
+      "Urgency — disconnection in 2-4 hours if you don't pay immediately",
+      "Calls from unfamiliar numbers claiming to be from your electricity board"
+    ],
+    "what_to_do": [
+      "Check your actual bill status on your electricity provider's official website or app",
+      "Never pay via numbers or links received on WhatsApp",
+      "Call your electricity board's official helpline to verify",
+      "Official electricity board payments happen only through their portal or designated payment apps",
+      "Report the number to cybercrime.gov.in and TRAI's DND service"
+    ],
+    "reported_cases": 2900,
+    "tags": ["electricity", "bill", "disconnection", "utility", "WhatsApp", "UPI"]
+  },
+  {
+    "id": "13",
+    "slug": "online-shopping-fraud",
+    "title": "Online Shopping Fraud",
+    "category": "E-Commerce",
+    "severity": "medium",
+    "short_description": "Fake e-commerce websites or social media shops that take your money and deliver counterfeit goods or nothing at all.",
+    "how_it_works": "Fraudulent online stores are built with professional templates, stolen product images, and fake reviews to appear legitimate. They advertise heavily on Instagram and Facebook with steep discounts — often 60-80% off branded goods. Payments are taken, but products either never arrive, arrive as cheap counterfeits, or are wildly different from what was shown. Instagram and Facebook shops run by unknown accounts are common vectors. These stores often have slight variations of legitimate brand URLs.",
+    "red_flags": [
+      "Prices that are 60-80% lower than any other retailer",
+      "Website URL that closely mimics a known brand but isn't quite right",
+      "No clear return or refund policy",
+      "Only accepts UPI transfers to personal IDs or informal payment methods",
+      "Instagram page with only a few weeks of history and no genuine reviews",
+      "Pressure deals with countdown timers"
+    ],
+    "what_to_do": [
+      "Stick to established platforms like Amazon, Flipkart, or brands' official websites",
+      "Check WHOIS data to see when the website was registered — new sites are suspicious",
+      "Search for the store name plus the word scam or review before purchasing",
+      "Prefer credit card or COD for unknown stores — UPI transfers are harder to reverse",
+      "Report fraudulent sites to cybercrime.gov.in and the platform they advertise on"
+    ],
+    "reported_cases": 5500,
+    "tags": ["shopping", "e-commerce", "Instagram", "fake website", "counterfeit", "delivery"]
+  },
+  {
+    "id": "14",
+    "slug": "loan-app-scam",
+    "title": "Predatory Loan App Scam",
+    "category": "Financial",
+    "severity": "high",
+    "short_description": "Illegal lending apps that access your contacts and photos to harass and blackmail you into paying extortionate interest.",
+    "how_it_works": "Predatory loan apps are marketed aggressively on social media as instant, no-documentation micro-loans. They request access to your contacts, photos, and gallery during setup. When you accept the loan, you agree to hidden terms with interest rates that can exceed 300-500% APR. Within days, when you cannot repay, the harassment begins: collection agents call your family and colleagues using your stolen contacts, send morphed photos, and threaten to expose you. These apps are often not registered with the RBI and operate from shell companies.",
+    "red_flags": [
+      "App asks for access to contacts, photos, and camera before loan approval",
+      "No RBI registration number displayed",
+      "Loan amount received is less than what you applied for — fee deducted upfront",
+      "Interest and repayment terms are unclear or hidden in long terms and conditions",
+      "Repayment collectors call your contacts or threaten to share personal images",
+      "App is available only as an APK download, not on the official Play Store"
+    ],
+    "what_to_do": [
+      "Only borrow from RBI-registered NBFCs or banks — verify on rbi.org.in",
+      "Revoke all permissions granted to suspicious apps immediately in phone settings",
+      "Report harassment to cybercrime.gov.in and the RBI Sachet portal",
+      "If your photos are being misused, file a complaint under IT Act Section 67",
+      "Contact the National Cyber Crime Helpline: 1930"
+    ],
+    "reported_cases": 4800,
+    "tags": ["loan app", "NBFC", "harassment", "blackmail", "contacts", "RBI", "interest"]
+  },
+  {
+    "id": "15",
+    "slug": "customer-care-impersonation",
+    "title": "Fake Customer Care",
+    "category": "Phishing",
+    "severity": "medium",
+    "short_description": "Scammers pose as bank or app customer support to extract OTPs and account access from unsuspecting users.",
+    "how_it_works": "When you search for a customer care number on Google, the top results aren't always legitimate. Scammers buy Google Ads or create SEO-optimized fake pages to get their fraudulent numbers ranked high. When you call with a genuine complaint, you reach a scammer who sounds professional, uses your name, and asks you to verify your account by sharing your OTP, card number, or UPI PIN. They may claim to process a refund using remote access tools. This also happens on Twitter/X, where fake support accounts reply to complaints faster than the real company.",
+    "red_flags": [
+      "Customer care numbers found on Google that aren't on the company's official website",
+      "Support agents asking for OTPs, card CVVs, or UPI PINs to verify your account",
+      "Being asked to install AnyDesk, TeamViewer, or QuickSupport for technical assistance",
+      "Fake Twitter/X handles with slight variations of official brand names replying to complaints",
+      "Any refund that requires you to enter your payment details again"
+    ],
+    "what_to_do": [
+      "Always find customer care numbers from the official app or website, not Google search",
+      "No legitimate support agent will ever ask for your OTP or full card number",
+      "Never install remote access apps on the instruction of someone who called you",
+      "Report fake support numbers to the company directly and to Google's feedback tool",
+      "File a complaint at cybercrime.gov.in with the phone number and call details"
+    ],
+    "reported_cases": 3600,
+    "tags": ["customer care", "OTP", "bank", "Google", "support", "impersonation", "UPI"]
+  }
+]

@@ -1,0 +1,23 @@
+.severity-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-weight: var(--weight-semibold);
+  background-color: var(--badge-subtle);
+  color: var(--badge-color);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.severity-badge--sm { font-size: var(--text-xs); }
+.severity-badge--md { font-size: var(--text-sm); padding: 5px 12px; }
+
+.severity-badge__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background-color: var(--badge-color);
+  flex-shrink: 0;
+}
