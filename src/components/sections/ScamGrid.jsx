@@ -1,25 +1,31 @@
-import { useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
-import { Link } from 'react-router-dom'
-import ScamCard from '../ui/ScamCard'
-import CategoryFilter from '../ui/CategoryFilter'
-import SearchBar from '../ui/SearchBar'
-import Icon from '../ui/Icons'
-import { useFilteredScams, useCategories } from '../../hooks/useScams'
-import './ScamGrid.css'
+import { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import ScamCard from '../ui/ScamCard';
+import CategoryFilter from '../ui/CategoryFilter';
+import SearchBar from '../ui/SearchBar';
+import Icon from '../ui/Icons';
+import { useFilteredScams, useCategories } from '../../hooks/useScams';
+import './ScamGrid.css';
 
-export default function ScamGrid({ showSearch = false, showTitle = true, initialQuery = '' }) {
-  const [query, setQuery] = useState(initialQuery)
-  const [category, setCategory] = useState('All')
-  const [severity, setSeverity] = useState('All')
+export default function ScamGrid({
+  showSearch = false,
+  showTitle = true,
+  initialQuery = '',
+  limit,
+}) {
+  const [query, setQuery] = useState(initialQuery);
+  const [category, setCategory] = useState('All');
+  const [severity, setSeverity] = useState('All');
 
-  const categories = useCategories()
-  const { scams, loading } = useFilteredScams({ query, category, severity })
+  const categories = useCategories();
+  const { scams, loading } = useFilteredScams({ query, category, severity });
+
+  const displayedScams = limit ? scams.slice(0, limit) : scams;
 
   return (
     <section className="scam-grid-section">
       <div className="container">
-
         {showTitle && (
           <div className="scam-grid__header">
             <div>
@@ -58,7 +64,9 @@ export default function ScamGrid({ showSearch = false, showTitle = true, initial
                 className={`scam-grid__severity-btn scam-grid__severity-btn--${s} ${severity === s ? 'scam-grid__severity-btn--active' : ''}`}
                 onClick={() => setSeverity(s)}
               >
-                {s === 'All' ? 'All Risk' : s.charAt(0).toUpperCase() + s.slice(1)}
+                {s === 'All'
+                  ? 'All Risk'
+                  : s.charAt(0).toUpperCase() + s.slice(1)}
               </button>
             ))}
           </div>
@@ -81,15 +89,28 @@ export default function ScamGrid({ showSearch = false, showTitle = true, initial
             <p>Try a different search term or clear your filters.</p>
             <button
               className="scam-grid__reset"
-              onClick={() => { setQuery(''); setCategory('All'); setSeverity('All') }}
+              onClick={() => {
+                setQuery('');
+                setCategory('All');
+                setSeverity('All');
+              }}
             >
               Clear all filters
             </button>
           </motion.div>
         ) : (
+          // <AnimatePresence mode="wait">
+          //   <div className="scam-grid__grid">
+          //     {scams.map((scam, i) => (
+          //       <ScamCard key={scam.id} scam={scam} index={i} />
+          //     ))}
+          //   </div>
+          // </AnimatePresence>
+
           <AnimatePresence mode="wait">
             <div className="scam-grid__grid">
-              {scams.map((scam, i) => (
+              {/* Map over displayedScams instead of scams */}
+              {displayedScams.map((scam, i) => (
                 <ScamCard key={scam.id} scam={scam} index={i} />
               ))}
             </div>
@@ -106,5 +127,5 @@ export default function ScamGrid({ showSearch = false, showTitle = true, initial
         )}
       </div>
     </section>
-  )
+  );
 }

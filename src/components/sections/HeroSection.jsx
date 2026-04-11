@@ -3,7 +3,7 @@ import SearchBar from '../ui/SearchBar';
 import './HeroSection.css';
 
 const STATS = [
-  { number: '15+', label: 'Scam types documented' },
+  { number: '40+', label: 'Scam types documented' },
   { number: '46K+', label: 'Reports tracked' },
   { number: '1930', label: 'Helpline number' },
 ];

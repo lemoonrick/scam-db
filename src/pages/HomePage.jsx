@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <ScamGrid showTitle={true} showSearch={false} />
+      <ScamGrid showTitle={true} showSearch={false} limit={9} />
       <SpotTheScam />
       <CommunityReports />
       <LatestBlogs />
