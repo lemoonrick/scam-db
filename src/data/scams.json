@@ -6,7 +6,7 @@
     "category": "Phishing",
     "severity": "high",
     "short_description": "Fraudulent emails disguised as legitimate institutions to steal your login credentials and personal data.",
-    "how_it_works": "Phishing emails are crafted to look almost identical to messages from banks, government agencies, e-commerce platforms, or popular services like Google and Netflix. Scammers send mass emails with urgent subject lines like 'Your account has been compromised' or 'Immediate action required.' The email contains a link that takes you to a fake website that mirrors the real one. When you enter your credentials, they go straight to the attacker. Modern phishing attacks are highly sophisticated — logos, fonts, and even sender domains are spoofed to appear genuine. Some emails include malware attachments disguised as invoices or shipping notices that install keyloggers on your device.",
+    "how_it_works": "Phishing emails are crafted to look almost identical to messages from banks, government agencies, e-commerce platforms, or popular services like Google and Netflix. Scammers send mass emails with urgent subject lines like 'Your account has been compromised' or 'Immediate action required.' The email contains a link that takes you to a fake website that mirrors the real one. When you enter your credentials, they go straight to the attacker. Modern phishing attacks are highly sophisticated with spoofed logos, fonts, and even sender domains. Some emails include malware attachments disguised as invoices or shipping notices that install keyloggers on your device.",
     "red_flags": [
       "Urgent language pressuring you to act immediately",
       "Sender email domain is slightly misspelled (e.g., support@paypa1.com)",
@@ -16,13 +16,14 @@
       "Unexpected emails about accounts you didn't create or orders you didn't place"
     ],
     "what_to_do": [
-      "Never click links in suspicious emails — go directly to the website by typing the URL",
+      "Never click links in suspicious emails, go directly to the website by typing the URL",
       "Report the phishing email to your email provider and the impersonated organization",
       "If you accidentally entered credentials, change your password immediately and enable 2FA",
       "Run a malware scan if you downloaded any attachment",
       "Check your account for unauthorized activity"
     ],
     "reported_cases": 3400,
+    "source_link": "https://cybercrime.gov.in",
     "tags": ["email", "credentials", "identity theft", "password", "online"]
   },
   {
@@ -32,10 +33,10 @@
     "category": "Romance",
     "severity": "high",
     "short_description": "Fake romantic relationships built over weeks or months to emotionally manipulate victims into sending money.",
-    "how_it_works": "Romance scammers create fake profiles on dating apps, social media, or even LinkedIn using stolen photos of attractive people — often models or military personnel. They invest significant time building an emotional connection with their target, sometimes communicating daily for weeks or months. Once trust is established, a crisis emerges: a medical emergency, a business deal gone wrong, a plane ticket to visit you. The ask for money starts small and escalates. Victims often send tens of thousands of rupees before realizing the person never existed. These operations are frequently run by organized crime syndicates, sometimes using multiple characters to work a single victim.",
+    "how_it_works": "Romance scammers create fake profiles on dating apps, social media, or even LinkedIn using stolen photos of attractive people. They invest significant time building an emotional connection with their target, sometimes communicating daily for weeks or months. Once trust is established, a crisis emerges like a medical emergency, a business deal gone wrong, or a plane ticket to visit you. The ask for money starts small and escalates. Victims often send tens of thousands of rupees before realizing the person never existed. These operations are frequently run by organized crime syndicates.",
     "red_flags": [
-      "Profile photos look too perfect — reverse image search often reveals stock photos",
-      "They can never video call, always have excuses (bad connection, camera broken)",
+      "Profile photos look too perfect, reverse image search often reveals stock photos",
+      "They can never video call and always have excuses like a bad connection",
       "They fall in love unusually fast and use excessive flattery",
       "They work abroad in high-status roles like military, oil rig, or UN worker",
       "Any request for money, gift cards, or cryptocurrency",
@@ -49,7 +50,14 @@
       "If you've sent money, contact your bank immediately to attempt a reversal"
     ],
     "reported_cases": 1890,
-    "tags": ["dating", "emotional manipulation", "money transfer", "social media", "trust"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "dating",
+      "emotional manipulation",
+      "money transfer",
+      "social media",
+      "trust"
+    ]
   },
   {
     "id": "3",
@@ -58,23 +66,31 @@
     "category": "Tech Support",
     "severity": "high",
     "short_description": "Fake Microsoft or Apple alerts claiming your computer is infected, tricking you into paying for fake fixes.",
-    "how_it_works": "A pop-up suddenly fills your screen, warning that your computer is infected with a virus and that you must call a toll-free number immediately. The number connects you to a scammer posing as a Microsoft or Apple technician. They ask to remotely access your computer using tools like AnyDesk or TeamViewer. Once they have access, they pretend to find threats, show you alarming-looking system logs, and pressure you into paying hundreds for fake repair services or protection plans. Often, while they have access, they are actually installing malware, accessing your banking apps, or stealing saved passwords. Elderly users are disproportionately targeted.",
+    "how_it_works": "A pop-up suddenly fills your screen warning that your computer is infected with a virus and that you must call a toll-free number immediately. The number connects you to a scammer posing as a Microsoft or Apple technician. They ask to remotely access your computer using tools like AnyDesk or TeamViewer. Once they have access, they pretend to find threats, show you alarming system logs, and pressure you into paying hundreds for fake repair services. Often, while they have access, they are actually installing malware or stealing saved passwords. Elderly users are disproportionately targeted.",
     "red_flags": [
       "Unsolicited pop-ups claiming to be from Microsoft, Apple, or your antivirus",
-      "Phone numbers displayed in alarming alerts — legitimate companies don't work this way",
+      "Phone numbers displayed in alarming alerts since legitimate companies don't work this way",
       "Any request to install remote access software",
       "Pressure to pay immediately via gift cards, wire transfer, or crypto",
       "Claims that your IP address or license key has been stolen"
     ],
     "what_to_do": [
-      "Close the pop-up — press Alt+F4, or force-quit your browser",
+      "Close the pop-up by pressing Alt+F4 or force-quitting your browser",
       "Never call numbers shown in pop-up warnings",
       "Never allow remote access to someone who contacted you first",
-      "Run a legitimate antivirus scan (Windows Defender or Malwarebytes)",
+      "Run a legitimate antivirus scan using Windows Defender or Malwarebytes",
       "If you gave them access, change all passwords and contact your bank"
     ],
     "reported_cases": 2150,
-    "tags": ["computer", "remote access", "Microsoft", "Apple", "pop-up", "software"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "computer",
+      "remote access",
+      "Microsoft",
+      "Apple",
+      "pop-up",
+      "software"
+    ]
   },
   {
     "id": "4",
@@ -83,23 +99,24 @@
     "category": "Financial",
     "severity": "high",
     "short_description": "Fake investment platforms promising extraordinary returns on crypto, stocks, or forex to steal your capital.",
-    "how_it_works": "Investment fraud has exploded with the rise of cryptocurrency. Scammers build professional-looking platforms with real-time dashboards showing your profits growing. They recruit victims via social media, WhatsApp groups, or through someone you trust. Initial small investments appear to succeed — you can even withdraw a little profit at first, which is designed to build confidence. When you invest a large amount, the platform either disappears overnight or invents excuses why you cannot withdraw. Some scams are run as Ponzi schemes where early investors are paid using funds from newer ones, until the whole structure collapses.",
+    "how_it_works": "Investment fraud has exploded with the rise of cryptocurrency. Scammers build professional platforms with real-time dashboards showing your profits growing. They recruit victims via social media, WhatsApp groups, or through someone you trust. Initial small investments appear to succeed and you can even withdraw a little profit at first, which builds confidence. When you invest a large amount, the platform either disappears overnight or invents excuses why you cannot withdraw. Some scams are run as Ponzi schemes where early investors are paid using funds from newer ones.",
     "red_flags": [
-      "Guaranteed high returns with zero risk — no legitimate investment can promise this",
+      "Guaranteed high returns with zero risk since no legitimate investment can promise this",
       "Pressure to invest quickly before a limited opportunity closes",
       "Platform not registered with SEBI, AMFI, or other financial regulators",
       "Recruiters who earn commission for bringing in new investors",
       "Withdrawal requests met with delays, fees, or complete silence",
-      "Communication only via Telegram or WhatsApp, never formal channels"
+      "Communication only via Telegram or WhatsApp"
     ],
     "what_to_do": [
       "Verify any investment platform on SEBI's registered entities list",
       "Never invest more than you can afford to lose in any unverified platform",
       "Report to SEBI, RBI, or your local cybercrime police with all evidence",
-      "Do not pay any release fees or taxes to withdraw — this is a further scam",
+      "Do not pay any release fees or taxes to withdraw as this is a further scam",
       "Consult a licensed financial advisor before any significant investment"
     ],
     "reported_cases": 5200,
+    "source_link": "https://sachet.rbi.org.in",
     "tags": ["crypto", "stocks", "forex", "ponzi", "money", "returns", "SEBI"]
   },
   {
@@ -109,7 +126,7 @@
     "category": "Employment",
     "severity": "medium",
     "short_description": "Fraudulent job listings that collect personal information or upfront fees from unsuspecting job seekers.",
-    "how_it_works": "Fake job offers appear on legitimate job boards like LinkedIn, Indeed, or Naukri, or arrive via WhatsApp and email. The listings offer high-paying remote work with minimal qualifications. After an easy interview (often just a WhatsApp chat), you receive an offer letter from what looks like a real company. Then come the traps: a registration fee, a training kit purchase, or a request for your Aadhaar, PAN, and bank details for payroll processing. Some scams involve task-based jobs where you are asked to like videos or rate products and paid small initial amounts to build trust before being scammed for a larger sum.",
+    "how_it_works": "Fake job offers appear on legitimate job boards like LinkedIn, Indeed, or Naukri, or arrive via WhatsApp and email. The listings offer high-paying remote work with minimal qualifications. After an easy interview, you receive an offer letter from what looks like a real company. Then come the traps like a registration fee, a training kit purchase, or a request for your Aadhaar, PAN, and bank details for payroll processing. Some scams involve task-based jobs where you are asked to like videos or rate products and paid small initial amounts before being scammed for a larger sum.",
     "red_flags": [
       "Any upfront payment required for registration, training, or equipment",
       "Extremely high salary for vague or minimal work",
@@ -119,14 +136,23 @@
       "Urgency to accept the offer within hours"
     ],
     "what_to_do": [
-      "Research the company independently — look up their official website and LinkedIn",
-      "Never pay money to get a job — no legitimate employer asks for this",
+      "Research the company independently by looking up their official website and LinkedIn",
+      "Never pay money to get a job since no legitimate employer asks for this",
       "Verify the job listing exists on the company's official careers page",
       "Report fake listings to the job platform and to cybercrime.gov.in",
       "Don't share sensitive documents until you've verified the employer thoroughly"
     ],
     "reported_cases": 3100,
-    "tags": ["job", "employment", "LinkedIn", "WhatsApp", "registration fee", "identity"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "job",
+      "employment",
+      "LinkedIn",
+      "WhatsApp",
+      "WhatsApp scam",
+      "registration fee",
+      "identity"
+    ]
   },
   {
     "id": "6",
@@ -135,11 +161,11 @@
     "category": "Financial",
     "severity": "medium",
     "short_description": "Fake winning notifications that demand fees or taxes before releasing a prize that never existed.",
-    "how_it_works": "You receive a message, email, or even a physical letter claiming you've won a lottery, prize draw, or competition you never entered. The prize is often a large cash sum, an iPhone, or a car. To claim it, you are asked to pay a processing fee, customs duty, or release tax. Each payment unlocks another fee. The prize never arrives. These scams exploit the psychological rush of unexpected good fortune and the sunk cost fallacy. Some variants impersonate KBC (Kaun Banega Crorepati), government schemes, or international lotteries.",
+    "how_it_works": "You receive a message, email, or even a physical letter claiming you have won a lottery, prize draw, or competition you never entered. The prize is often a large cash sum, an iPhone, or a car. To claim it, you are asked to pay a processing fee, customs duty, or release tax. Each payment unlocks another fee but the prize never arrives. These scams exploit the psychological rush of unexpected good fortune and the sunk cost fallacy. Some variants impersonate KBC, government schemes, or international lotteries.",
     "red_flags": [
       "Winning a lottery or competition you never entered",
       "Any request for payment to release your prize",
-      "Urgency — you must claim within 24-48 hours or forfeit",
+      "Urgency to claim within 24 to 48 hours or forfeit",
       "Communication via unofficial Gmail or Yahoo addresses",
       "The prize authority asks for personal and bank details upfront",
       "Impersonation of KBC, government schemes, or well-known brands"
@@ -152,6 +178,7 @@
       "Report to the National Cyber Crime Reporting Portal at cybercrime.gov.in"
     ],
     "reported_cases": 2800,
+    "source_link": "https://cybercrime.gov.in",
     "tags": ["lottery", "prize", "KBC", "WhatsApp", "winning", "fee"]
   },
   {
@@ -161,7 +188,7 @@
     "category": "Identity Theft",
     "severity": "high",
     "short_description": "Criminals port your mobile number to a new SIM to bypass OTP-based security and drain your bank accounts.",
-    "how_it_works": "A SIM swap attack is one of the most technically sophisticated scams targeting everyday people. The attacker first collects your personal data through phishing, data breaches, or social engineering. They then visit a mobile store or call your carrier, impersonate you, and request that your number be transferred to a new SIM. Once successful, your phone loses signal. The attacker now receives all your OTPs and can reset passwords for your email, bank accounts, and UPI apps. Within minutes, accounts can be emptied. Victims often don't realize what happened until they notice their phone has no service.",
+    "how_it_works": "A SIM swap attack is extremely sophisticated. The attacker first collects your personal data through phishing, data breaches, or social engineering. They then visit a mobile store or call your carrier, impersonate you, and request that your number be transferred to a new SIM. Once successful, your phone loses signal. The attacker now receives all your OTPs and can reset passwords for your email, bank accounts, and UPI apps. Within minutes, accounts can be emptied. Victims often don't realize what happened until they notice their phone has no service.",
     "red_flags": [
       "Your phone suddenly loses all network signal without explanation",
       "You stop receiving calls and SMS messages unexpectedly",
@@ -172,11 +199,12 @@
     "what_to_do": [
       "If your phone loses signal, call your carrier immediately from another device",
       "Enable SIM lock or port protection with your mobile carrier",
-      "Use authenticator apps (Google Authenticator, Authy) instead of SMS OTP where possible",
+      "Use authenticator apps like Google Authenticator instead of SMS OTP where possible",
       "Alert your bank immediately if you suspect a SIM swap has occurred",
       "File a police complaint and contact TRAI's grievance portal"
     ],
     "reported_cases": 1450,
+    "source_link": "https://cybercrime.gov.in",
     "tags": ["SIM", "OTP", "mobile", "bank", "identity", "UPI", "telecom"]
   },
   {
@@ -186,23 +214,33 @@
     "category": "Financial",
     "severity": "high",
     "short_description": "Fraudsters trick UPI users into scanning fake QR codes or approving payment requests disguised as money receipts.",
-    "how_it_works": "UPI scams exploit one fundamental confusion: entering your PIN to receive money is actually how you send it. Scammers pose as buyers on OLX or Quikr, or as someone who accidentally sent you money. They send a payment request through PhonePe, Google Pay, or Paytm and tell you to enter your PIN to accept the money. You enter your PIN and money leaves your account. In QR code variants, victims are sent a code to scan to receive payment — but QR codes on UPI can only initiate payments, never receive them. Social engineering is the core mechanic: urgency, authority, and confusion are weaponized.",
+    "how_it_works": "UPI scams exploit one fundamental confusion: entering your PIN to receive money is actually how you send it. Scammers pose as buyers on OLX or Quikr, or as someone who accidentally sent you money. They send a payment request through PhonePe, Google Pay, or Paytm and tell you to enter your PIN to accept the money. You enter your PIN and money leaves your account. In QR code variants, victims are sent a code to scan to receive payment, but QR codes on UPI can only initiate payments. Social engineering is the core mechanic.",
     "red_flags": [
-      "Anyone asking you to enter your UPI PIN to receive money — this is never required",
+      "Anyone asking you to enter your UPI PIN to receive money",
       "Incoming collect requests from unknown UPI IDs",
       "QR codes sent via WhatsApp or SMS to receive a payment",
       "Buyer on OLX or Quikr sending multiple small payment requests to test before a large one",
       "Caller claiming to be from your bank asking to verify UPI details"
     ],
     "what_to_do": [
-      "Remember: you only need your PIN to send money, never to receive it",
+      "Remember that you only need your PIN to send money, never to receive it",
       "Decline all collect requests from unknown numbers",
       "Never scan QR codes sent by strangers to receive money",
       "Report fraud immediately via the UPI app's support and your bank's helpline",
-      "File a complaint at cybercrime.gov.in or call 1930 (National Cybercrime Helpline)"
+      "File a complaint at cybercrime.gov.in or call 1930"
     ],
     "reported_cases": 6700,
-    "tags": ["UPI", "PhonePe", "GPay", "Paytm", "QR code", "OLX", "payment"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "UPI",
+      "UPI fraud",
+      "PhonePe",
+      "GPay",
+      "Paytm",
+      "QR code",
+      "OLX",
+      "payment"
+    ]
   },
   {
     "id": "9",
@@ -211,7 +249,7 @@
     "category": "Phishing",
     "severity": "medium",
     "short_description": "Fake delivery notifications trick you into paying customs fees or revealing personal data for parcels you never ordered.",
-    "how_it_works": "With the boom in online shopping, courier scams have become extremely effective. You receive an SMS or WhatsApp message claiming a parcel is awaiting delivery but requires a small customs or re-delivery fee. The link leads to a convincing fake page for FedEx, DHL, India Post, or Amazon. When you pay the fee, you hand over your card details, which are then used for much larger unauthorized transactions. Other variants claim your parcel contains contraband and a police officer calls threatening arrest unless you pay a fine — this is the digital arrest scam that has gained widespread attention in India.",
+    "how_it_works": "You receive an SMS or WhatsApp message claiming a parcel is awaiting delivery but requires a small customs or re-delivery fee. The link leads to a convincing fake page for FedEx, DHL, India Post, or Amazon. When you pay the fee, you hand over your card details, which are then used for much larger unauthorized transactions. Other variants claim your parcel contains contraband and a police officer calls threatening arrest unless you pay a fine.",
     "red_flags": [
       "Unexpected delivery notifications for parcels you didn't order",
       "Links in SMS or WhatsApp messages leading to payment pages",
@@ -223,12 +261,21 @@
     "what_to_do": [
       "Always track parcels only through the official courier website, not SMS links",
       "Legitimate customs fees are never paid via links sent on WhatsApp",
-      "Hang up on any caller threatening arrest for a parcel — police don't work this way",
-      "Do not engage; block and report the number",
+      "Hang up on any caller threatening arrest for a parcel since police don't work this way",
+      "Do not engage, just block and report the number",
       "Report digital arrest scams to cybercrime.gov.in immediately"
     ],
     "reported_cases": 4100,
-    "tags": ["courier", "parcel", "DHL", "FedEx", "customs", "delivery", "digital arrest"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "courier",
+      "parcel",
+      "DHL",
+      "FedEx",
+      "customs",
+      "delivery",
+      "digital arrest"
+    ]
   },
   {
     "id": "10",
@@ -237,7 +284,7 @@
     "category": "Identity Theft",
     "severity": "high",
     "short_description": "Criminals misuse your Aadhaar or PAN to open bank accounts, take loans, or file fake tax returns in your name.",
-    "how_it_works": "Your Aadhaar and PAN numbers are gateways to your financial and civic identity in India. Scammers obtain these through phishing, data leaks, fake KYC calls, or by purchasing data from corrupt insiders. With your details, they can open bank accounts for money laundering, apply for instant personal loans through digital lending apps, or file fraudulent income tax returns to claim refunds. Victims often discover the fraud only when they apply for a loan themselves and find their credit score destroyed, or receive notices from the Income Tax department.",
+    "how_it_works": "Your Aadhaar and PAN numbers are gateways to your financial identity. Scammers obtain these through phishing, data leaks, fake KYC calls, or by purchasing data from corrupt insiders. With your details, they can open bank accounts for money laundering, apply for instant personal loans through digital lending apps, or file fraudulent income tax returns to claim refunds. Victims often discover the fraud only when they apply for a loan themselves and find their credit score destroyed, or receive notices from the Income Tax department.",
     "red_flags": [
       "Calls asking to update or verify your Aadhaar for banking or government schemes",
       "Unsolicited OTPs for Aadhaar authentication you didn't trigger",
@@ -250,9 +297,10 @@
       "Check your Aadhaar authentication history on the UIDAI portal regularly",
       "Monitor your CIBIL score every few months for unauthorized credit activity",
       "Never share Aadhaar or PAN details over phone or unverified websites",
-      "Report misuse to UIDAI (1947), cybercrime.gov.in, and the Income Tax department"
+      "Report misuse to UIDAI, cybercrime.gov.in, and the Income Tax department"
     ],
     "reported_cases": 3800,
+    "source_link": "https://uidai.gov.in",
     "tags": ["Aadhaar", "PAN", "identity", "KYC", "loan", "tax", "UIDAI"]
   },
   {
@@ -262,7 +310,7 @@
     "category": "Education",
     "severity": "medium",
     "short_description": "Fraudulent scholarships targeting students and parents with fake government scheme names to extract registration fees.",
-    "how_it_works": "Fake scholarship scams are particularly cruel because they target students and families who genuinely need financial support. Scammers send messages or make calls claiming the recipient has been selected for a government or private scholarship. The scheme often uses names similar to real government programs like PM Scholarship or NSP. To process the scholarship, victims are asked to pay a small registration fee or processing charge. Some variants collect bank account details to transfer the scholarship amount, then use them for fraudulent transactions.",
+    "how_it_works": "Fake scholarship scams target students and families who genuinely need financial support. Scammers send messages or make calls claiming the recipient has been selected for a government or private scholarship. The scheme often uses names similar to real government programs like PM Scholarship or NSP. To process the scholarship, victims are asked to pay a small registration fee or processing charge. Some variants collect bank account details to transfer the scholarship amount, then use them for fraudulent transactions.",
     "red_flags": [
       "Scholarship notifications via WhatsApp or informal SMS",
       "Any fee required to apply for or receive a scholarship",
@@ -272,14 +320,22 @@
       "Pressure to complete payment quickly before the scheme closes"
     ],
     "what_to_do": [
-      "Verify all scholarships on the National Scholarship Portal: scholarships.gov.in",
+      "Verify all scholarships on the National Scholarship Portal",
       "Legitimate government scholarships never require payment",
       "Cross-check with your school or college administration before applying",
       "Report fake scholarship messages to cybercrime.gov.in",
       "Educate younger siblings and peers about these scams"
     ],
     "reported_cases": 1600,
-    "tags": ["scholarship", "education", "students", "government", "PM scholarship", "NSP"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "scholarship",
+      "education",
+      "students",
+      "government",
+      "PM scholarship",
+      "NSP"
+    ]
   },
   {
     "id": "12",
@@ -290,10 +346,10 @@
     "short_description": "Fake electricity disconnection threats via SMS or WhatsApp forcing you to make immediate payments through unofficial channels.",
     "how_it_works": "You receive an SMS or WhatsApp message claiming your electricity connection will be disconnected tonight due to an unpaid bill. The message provides a mobile number to call or a payment link. When you call, a convincing electricity department employee asks for your consumer number and then asks you to pay via UPI or by sharing card details. Sometimes they send a QR code or a payment link. If you pay, the money goes directly to the scammer. The threat of immediate disconnection creates enough panic to bypass rational judgment.",
     "red_flags": [
-      "Disconnection threats via WhatsApp or informal SMS — electricity boards use official channels",
+      "Disconnection threats via WhatsApp or informal SMS",
       "Mobile numbers provided for payments instead of official helpline numbers",
       "Requests to pay via personal UPI IDs rather than official government portals",
-      "Urgency — disconnection in 2-4 hours if you don't pay immediately",
+      "Urgency claiming disconnection in 2 to 4 hours if you don't pay immediately",
       "Calls from unfamiliar numbers claiming to be from your electricity board"
     ],
     "what_to_do": [
@@ -304,7 +360,15 @@
       "Report the number to cybercrime.gov.in and TRAI's DND service"
     ],
     "reported_cases": 2900,
-    "tags": ["electricity", "bill", "disconnection", "utility", "WhatsApp", "UPI"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "electricity",
+      "bill",
+      "disconnection",
+      "utility",
+      "WhatsApp",
+      "UPI"
+    ]
   },
   {
     "id": "13",
@@ -313,9 +377,9 @@
     "category": "E-Commerce",
     "severity": "medium",
     "short_description": "Fake e-commerce websites or social media shops that take your money and deliver counterfeit goods or nothing at all.",
-    "how_it_works": "Fraudulent online stores are built with professional templates, stolen product images, and fake reviews to appear legitimate. They advertise heavily on Instagram and Facebook with steep discounts — often 60-80% off branded goods. Payments are taken, but products either never arrive, arrive as cheap counterfeits, or are wildly different from what was shown. Instagram and Facebook shops run by unknown accounts are common vectors. These stores often have slight variations of legitimate brand URLs.",
+    "how_it_works": "Fraudulent online stores are built with professional templates, stolen product images, and fake reviews to appear legitimate. They advertise heavily on Instagram and Facebook with steep discounts, often 60 to 80 percent off branded goods. Payments are taken, but products either never arrive, arrive as cheap counterfeits, or are wildly different from what was shown. Instagram and Facebook shops run by unknown accounts are common vectors. These stores often have slight variations of legitimate brand URLs.",
     "red_flags": [
-      "Prices that are 60-80% lower than any other retailer",
+      "Prices that are 60 to 80 percent lower than any other retailer",
       "Website URL that closely mimics a known brand but isn't quite right",
       "No clear return or refund policy",
       "Only accepts UPI transfers to personal IDs or informal payment methods",
@@ -324,13 +388,21 @@
     ],
     "what_to_do": [
       "Stick to established platforms like Amazon, Flipkart, or brands' official websites",
-      "Check WHOIS data to see when the website was registered — new sites are suspicious",
+      "Check WHOIS data to see when the website was registered since new sites are suspicious",
       "Search for the store name plus the word scam or review before purchasing",
-      "Prefer credit card or COD for unknown stores — UPI transfers are harder to reverse",
+      "Prefer credit card or COD for unknown stores because UPI transfers are harder to reverse",
       "Report fraudulent sites to cybercrime.gov.in and the platform they advertise on"
     ],
     "reported_cases": 5500,
-    "tags": ["shopping", "e-commerce", "Instagram", "fake website", "counterfeit", "delivery"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "shopping",
+      "e-commerce",
+      "Instagram",
+      "fake website",
+      "counterfeit",
+      "delivery"
+    ]
   },
   {
     "id": "14",
@@ -339,24 +411,33 @@
     "category": "Financial",
     "severity": "high",
     "short_description": "Illegal lending apps that access your contacts and photos to harass and blackmail you into paying extortionate interest.",
-    "how_it_works": "Predatory loan apps are marketed aggressively on social media as instant, no-documentation micro-loans. They request access to your contacts, photos, and gallery during setup. When you accept the loan, you agree to hidden terms with interest rates that can exceed 300-500% APR. Within days, when you cannot repay, the harassment begins: collection agents call your family and colleagues using your stolen contacts, send morphed photos, and threaten to expose you. These apps are often not registered with the RBI and operate from shell companies.",
+    "how_it_works": "Predatory loan apps are marketed aggressively on social media as instant, no-documentation micro-loans. They request access to your contacts, photos, and gallery during setup. When you accept the loan, you agree to hidden terms with interest rates that can exceed 300 percent APR. Within days, when you cannot repay, the harassment begins. Collection agents call your family and colleagues using your stolen contacts, send morphed photos, and threaten to expose you. These apps are often not registered with the RBI.",
     "red_flags": [
       "App asks for access to contacts, photos, and camera before loan approval",
       "No RBI registration number displayed",
-      "Loan amount received is less than what you applied for — fee deducted upfront",
+      "Loan amount received is less than what you applied for with fees deducted upfront",
       "Interest and repayment terms are unclear or hidden in long terms and conditions",
       "Repayment collectors call your contacts or threaten to share personal images",
       "App is available only as an APK download, not on the official Play Store"
     ],
     "what_to_do": [
-      "Only borrow from RBI-registered NBFCs or banks — verify on rbi.org.in",
+      "Only borrow from RBI-registered NBFCs or banks by verifying on rbi.org.in",
       "Revoke all permissions granted to suspicious apps immediately in phone settings",
       "Report harassment to cybercrime.gov.in and the RBI Sachet portal",
       "If your photos are being misused, file a complaint under IT Act Section 67",
-      "Contact the National Cyber Crime Helpline: 1930"
+      "Contact the National Cyber Crime Helpline at 1930"
     ],
     "reported_cases": 4800,
-    "tags": ["loan app", "NBFC", "harassment", "blackmail", "contacts", "RBI", "interest"]
+    "source_link": "https://sachet.rbi.org.in",
+    "tags": [
+      "loan app",
+      "NBFC",
+      "harassment",
+      "blackmail",
+      "contacts",
+      "RBI",
+      "interest"
+    ]
   },
   {
     "id": "15",
@@ -365,12 +446,12 @@
     "category": "Phishing",
     "severity": "medium",
     "short_description": "Scammers pose as bank or app customer support to extract OTPs and account access from unsuspecting users.",
-    "how_it_works": "When you search for a customer care number on Google, the top results aren't always legitimate. Scammers buy Google Ads or create SEO-optimized fake pages to get their fraudulent numbers ranked high. When you call with a genuine complaint, you reach a scammer who sounds professional, uses your name, and asks you to verify your account by sharing your OTP, card number, or UPI PIN. They may claim to process a refund using remote access tools. This also happens on Twitter/X, where fake support accounts reply to complaints faster than the real company.",
+    "how_it_works": "When you search for a customer care number on Google, the top results aren't always legitimate. Scammers buy Google Ads or create SEO-optimized fake pages to get their fraudulent numbers ranked high. When you call with a genuine complaint, you reach a scammer who sounds professional, uses your name, and asks you to verify your account by sharing your OTP, card number, or UPI PIN. They may claim to process a refund using remote access tools. This also happens on social media where fake support accounts reply to complaints.",
     "red_flags": [
       "Customer care numbers found on Google that aren't on the company's official website",
       "Support agents asking for OTPs, card CVVs, or UPI PINs to verify your account",
-      "Being asked to install AnyDesk, TeamViewer, or QuickSupport for technical assistance",
-      "Fake Twitter/X handles with slight variations of official brand names replying to complaints",
+      "Being asked to install AnyDesk or QuickSupport for technical assistance",
+      "Fake social media handles with slight variations of official brand names replying to complaints",
       "Any refund that requires you to enter your payment details again"
     ],
     "what_to_do": [
@@ -381,6 +462,709 @@
       "File a complaint at cybercrime.gov.in with the phone number and call details"
     ],
     "reported_cases": 3600,
-    "tags": ["customer care", "OTP", "bank", "Google", "support", "impersonation", "UPI"]
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "customer care",
+      "OTP",
+      "bank",
+      "Google",
+      "support",
+      "impersonation",
+      "UPI"
+    ]
+  },
+  {
+    "id": "16",
+    "slug": "digital-arrest-scam",
+    "title": "Digital Arrest Scam",
+    "category": "Identity Theft",
+    "severity": "high",
+    "short_description": "Scammers pose as CBI or Customs officers on a video call, claiming your Aadhaar is linked to illegal goods and forcing you to transfer funds to 'clear your name'.",
+    "how_it_works": "You receive an automated call claiming a FedEx package in your name contains passports, MDMA, or illegal SIM cards. The call is transferred to someone posing as a cyber police officer. They force you to join a Skype or WhatsApp video call where they are sitting in a fake police station setup. They tell you that you are under 'digital arrest' and cannot hang up or leave your room. To verify your innocence, they force you to transfer all your savings to a secret RBI safe account, promising it will be refunded after verification. It never is.",
+    "red_flags": [
+      "Automated voice calls from courier companies about illegal packages",
+      "Police officers requesting to interrogate you over Skype or WhatsApp",
+      "Official-looking letters bearing CBI, ED, or RBI logos sent over WhatsApp",
+      "Being told you are under 'digital arrest', a term that does not exist in Indian law",
+      "Demands to transfer money to a 'safe account' for verification"
+    ],
+    "what_to_do": [
+      "Hang up immediately. Real police do not interrogate or arrest people via Skype.",
+      "Never transfer money to prove your innocence.",
+      "Call the national cybercrime helpline at 1930 immediately.",
+      "Block the numbers and report them on the Chakshu portal."
+    ],
+    "reported_cases": 8400,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "digital arrest",
+      "CBI",
+      "customs",
+      "video call",
+      "FedEx",
+      "extortion"
+    ]
+  },
+  {
+    "id": "17",
+    "slug": "telegram-task-scam",
+    "title": "YouTube/Movie Rating Task Scam",
+    "category": "Employment",
+    "severity": "high",
+    "short_description": "Victims are paid small amounts to like YouTube videos, then manipulated into investing large sums into 'prepaid tasks' for higher returns.",
+    "how_it_works": "You receive a WhatsApp message offering a part-time job that only requires liking YouTube videos or rating hotels on Google. When you complete the first few tasks, they actually pay you 150 to 500 rupees to build deep trust. You are then added to a Telegram VIP group. Here, the 'manager' introduces 'prepaid tasks' or 'merchant tasks' where you must invest your own money to unlock higher commissions. Fake group members post screenshots of massive profits. Once you invest a large amount, they freeze your account and demand 'tax payments' to release your funds.",
+    "red_flags": [
+      "Unsolicited WhatsApp messages offering part-time work for simple clicks",
+      "Being moved to Telegram groups to receive instructions",
+      "Getting paid real money initially for doing almost nothing",
+      "Suddenly being asked to deposit money to unlock the next tier of tasks",
+      "The receptionist or manager using crypto terms for payment"
+    ],
+    "what_to_do": [
+      "Block the sender the moment you receive a WhatsApp message offering money for liking videos.",
+      "If you received the initial small payment, keep it and block them immediately.",
+      "Do not join their Telegram groups.",
+      "Never pay a 'security deposit' or 'prepaid fee' for freelance work."
+    ],
+    "reported_cases": 12500,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "Telegram",
+      "WhatsApp",
+      "YouTube",
+      "task",
+      "part-time",
+      "investment"
+    ]
+  },
+  {
+    "id": "18",
+    "slug": "fake-traffic-challan",
+    "title": "Fake E-Challan Scam",
+    "category": "Phishing",
+    "severity": "medium",
+    "short_description": "Fraudsters send SMS alerts mimicking traffic police, providing a malicious link to pay a fake speeding or parking fine.",
+    "how_it_works": "You receive a text message stating that a traffic violation has been registered against your vehicle. The SMS includes a link to view the challan and pay the fine. The link looks very similar to the official Parivahan website but is slightly misspelled. When you click the link, it either takes you to a fake payment gateway that steals your banking credentials, or it prompts you to download an APK file disguised as a challan receipt, which actually installs malware on your phone to intercept your OTPs.",
+    "red_flags": [
+      "The SMS comes from a standard 10-digit mobile number, not a verified sender ID",
+      "The link does not end in .gov.in",
+      "The website asks you to download an application to view the photo of your violation",
+      "The site asks for your ATM PIN or NetBanking password directly on the homepage"
+    ],
+    "what_to_do": [
+      "Never click links in SMS messages regarding traffic fines.",
+      "Check your pending challans only on the official echallan.parivahan.gov.in website or through the mParivahan app.",
+      "If you downloaded an APK, turn on airplane mode, delete the app, and format your phone.",
+      "Report the malicious link to the cyber police."
+    ],
+    "reported_cases": 4200,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["challan", "traffic", "RTO", "SMS", "phishing", "malware"]
+  },
+  {
+    "id": "19",
+    "slug": "video-call-sextortion",
+    "title": "Video Call Sextortion",
+    "category": "Romance",
+    "severity": "high",
+    "short_description": "Scammers initiate a video call, display inappropriate content, screen-record your face, and then blackmail you with the footage.",
+    "how_it_works": "You receive a random video call on WhatsApp from an unknown number, often with an attractive profile picture. If you answer, the screen might be black for a second, or it might immediately show explicit content. The scammers secretly screen-record the call, capturing your face alongside the explicit video. Within minutes, they send you the recorded clip and threaten to send it to your entire contact list and family members unless you pay a hefty ransom. They often pose as police officers calling later to 'settle the case' for a fee.",
+    "red_flags": [
+      "Unexpected WhatsApp video calls from unknown numbers, especially late at night",
+      "Profile pictures that look like professional models",
+      "Callers who immediately start taking off their clothes or showing explicit videos",
+      "Follow-up calls from individuals claiming to be YouTube executives or police officers offering to delete the video for money"
+    ],
+    "what_to_do": [
+      "Never answer video calls from unknown numbers.",
+      "If you accidentally answer, cover your camera immediately and cut the call.",
+      "Do not pay the ransom. Paying once only leads to more demands.",
+      "Deactivate your social media accounts temporarily so they cannot find your friends and family.",
+      "Report the incident to the police immediately; they handle these cases frequently."
+    ],
+    "reported_cases": 9100,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["sextortion", "video call", "WhatsApp", "blackmail", "ransom"]
+  },
+  {
+    "id": "20",
+    "slug": "aeps-biometric-cloning",
+    "title": "AePS Biometric Cloning",
+    "category": "Financial",
+    "severity": "high",
+    "short_description": "Fraudsters clone your fingerprints from public property registries to drain your bank accounts using the Aadhaar Enabled Payment System.",
+    "how_it_works": "The Aadhaar Enabled Payment System allows cash withdrawals using just an Aadhaar number and a fingerprint, bypassing the need for an OTP or ATM card. Scammers obtain your Aadhaar number and download copies of your property registration documents from state government websites. They use silicon and glue to create physical clones of your thumbprint. Using a cheap biometric device and a compromised banking correspondent login, they withdraw money from your account in small tranches without you ever receiving a warning.",
+    "red_flags": [
+      "Money is deducted from your account but you receive no OTPs beforehand",
+      "The bank statement shows AePS Withdrawal or MicroATM transactions you didn't make",
+      "You recently registered property or submitted physical thumbprints for official documents"
+    ],
+    "what_to_do": [
+      "Open the mAadhaar app or UIDAI website and lock your Aadhaar biometrics immediately.",
+      "You can temporarily unlock your biometrics when you actually need to use them.",
+      "If money is stolen, notify your bank within 24 hours to ensure you have zero liability.",
+      "File a police complaint and dispute the AePS transaction with your bank branch."
+    ],
+    "reported_cases": 5600,
+    "source_link": "https://uidai.gov.in",
+    "tags": ["Aadhaar", "AePS", "biometric", "fingerprint", "bank withdrawal"]
+  },
+  {
+    "id": "21",
+    "slug": "fake-ipo-trading",
+    "title": "Institutional Trading / Fake IPO Scam",
+    "category": "Financial",
+    "severity": "high",
+    "short_description": "Scammers add you to WhatsApp groups offering 'pre-IPO' shares or institutional block deals through a fake trading application.",
+    "how_it_works": "You are added to a WhatsApp or Telegram group run by someone posing as a famous stock market analyst or a representative of a major brokerage firm. They share daily stock tips that actually work, building trust. Then, they announce an exclusive institutional quota or pre-IPO access where you can buy shares at a massive discount. To participate, you must download their special trading app. You transfer money, and the app shows massive profits. When you try to withdraw, they freeze the account and demand 20 percent in profit taxes.",
+    "red_flags": [
+      "Being added to stock market WhatsApp groups without your permission",
+      "Promises of guaranteed 500 percent returns or guaranteed IPO allotments",
+      "Instructions to download a trading app via an APK link instead of the Google Play Store",
+      "The bank accounts you are asked to deposit money into belong to random individuals or shell companies, not the actual brokerage firm"
+    ],
+    "what_to_do": [
+      "Exit and report any unsolicited stock market WhatsApp groups.",
+      "Verify the broker's registration on the SEBI website before investing a single rupee.",
+      "Never install trading apps from unknown links.",
+      "Understand that there is no secret institutional quota available to retail investors through WhatsApp."
+    ],
+    "reported_cases": 7800,
+    "source_link": "https://sachet.rbi.org.in",
+    "tags": ["stocks", "IPO", "trading", "WhatsApp", "investment", "SEBI"]
+  },
+  {
+    "id": "22",
+    "slug": "olx-army-scam",
+    "title": "Armed Forces / OLX Scam",
+    "category": "E-Commerce",
+    "severity": "medium",
+    "short_description": "Fraudsters pose as military personnel being urgently transferred, offering vehicles at cheap prices but demanding advance transport fees.",
+    "how_it_works": "You find a listing on OLX, Quikr, or Facebook Marketplace for a car, bike, or smartphone at an unbelievably low price. The seller claims to be in the Indian Army, CISF, or Air Force and says they are being abruptly transferred, hence the cheap price. To prove their identity, they send you photos of a fake military ID card and a fake Aadhaar card. They tell you the vehicle is currently at a military base and will be delivered by an Army Cargo truck. They ask you to pay a small token amount, then a transport fee, then insurance. The vehicle never arrives.",
+    "red_flags": [
+      "Items priced significantly lower than market value",
+      "Sellers volunteering to send their ID cards before you even ask",
+      "The seller refuses to meet in person or let you inspect the item",
+      "Requests to pay a gate pass fee or army courier charge via UPI",
+      "The seller creates a fake sense of urgency due to a military transfer"
+    ],
+    "what_to_do": [
+      "Never buy a second-hand vehicle without physically inspecting it and checking the engine number.",
+      "Do not trust ID cards sent over WhatsApp as they are easily forged.",
+      "Never pay advance shipping fees for items bought on classified sites.",
+      "Report the seller account on the platform immediately."
+    ],
+    "reported_cases": 6200,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "OLX",
+      "Quikr",
+      "military",
+      "second-hand",
+      "advance fee",
+      "vehicle"
+    ]
+  },
+  {
+    "id": "23",
+    "slug": "government-scheme-scam",
+    "title": "Fake Government Scheme Scam",
+    "category": "Identity Theft",
+    "severity": "medium",
+    "short_description": "Scammers circulate links on WhatsApp promising free laptops, solar panels, or cash deposits under popular government welfare schemes.",
+    "how_it_works": "A viral message circulates in family WhatsApp groups claiming the government is giving away free laptops to students, free solar panels, or cash to women under schemes like PM Vishwakarma or Ladli Behna. The message includes a link to apply. The website looks official and features photos of political leaders. It asks you to fill out a form with your Aadhaar number, bank details, and mother's maiden name. After collecting your data, the site asks you to share the link with 10 WhatsApp groups to confirm your registration. Your data is then sold to other scammers.",
+    "red_flags": [
+      "Messages requiring you to forward the link to others to claim a benefit",
+      "Website URLs that use domains like .blogspot.com, .xyz, or .club instead of .gov.in",
+      "Websites with poor grammar or low-resolution government logos",
+      "Requests for your ATM PIN or NetBanking password to deposit the scheme money"
+    ],
+    "what_to_do": [
+      "Do not forward unverified scheme messages to family or friends.",
+      "Check the official MyGov.in portal or the specific state government website to verify if the scheme actually exists.",
+      "Never enter your Aadhaar or bank details on a website that does not end in .gov.in or .nic.in."
+    ],
+    "reported_cases": 3100,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["WhatsApp", "government", "schemes", "data theft", "fake website"]
+  },
+  {
+    "id": "24",
+    "slug": "credit-card-reward-scam",
+    "title": "Credit Card Reward Points Scam",
+    "category": "Phishing",
+    "severity": "high",
+    "short_description": "Victims receive alerts that their credit card reward points are expiring and are tricked into installing malicious APKs to redeem them.",
+    "how_it_works": "You receive an SMS or WhatsApp message appearing to be from your bank stating that you have thousands of reward points worth real cash expiring today. The message provides a link to an official redemption portal. When you visit the site, it asks you to download a Reward App to process the cash back. Once installed, the app requests permission to read your SMS messages. You are then asked to enter your credit card details to receive the money. The scammers initiate high-value transactions, and the malicious app intercepts the OTPs without you seeing them.",
+    "red_flags": [
+      "Urgent messages about points expiring today",
+      "Being asked to install an app from a website rather than the official Play Store or App Store",
+      "The app specifically requesting permission to view and send SMS messages",
+      "A reward redemption process that requires you to enter your CVV and expiry date"
+    ],
+    "what_to_do": [
+      "Only redeem reward points directly through your bank's official mobile banking app or verified net banking portal.",
+      "Never install APK files sent via SMS or WhatsApp.",
+      "If you entered your details, call your bank's toll-free number immediately to hotlist the card.",
+      "Review your app permissions and remove any unrecognized apps."
+    ],
+    "reported_cases": 4700,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["credit card", "reward points", "APK", "malware", "OTP", "bank"]
+  },
+  {
+    "id": "25",
+    "slug": "whatsapp-hijacking",
+    "title": "WhatsApp Account Hijacking",
+    "category": "Identity Theft",
+    "severity": "high",
+    "short_description": "Scammers trick you into dialing a USSD code that forwards your calls, allowing them to steal your WhatsApp account via voice OTP.",
+    "how_it_works": "You receive a call from someone claiming to be from your telecom provider or a courier company. They tell you there is an issue with your SIM card or parcel and ask you to dial a specific code, usually starting with *401*, followed by a 10-digit mobile number. Dialing *401* activates unconditional call forwarding on your phone. The scammer then installs WhatsApp on their device and enters your number. When WhatsApp asks for verification, they select Call Me. Since your calls are forwarded to them, they receive the voice OTP, hijack your WhatsApp, and start asking your contacts for emergency money.",
+    "red_flags": [
+      "Anyone asking you to dial a code starting with *401* or *21*",
+      "Callers creating panic about your SIM card being blocked in the next 2 hours",
+      "Receiving WhatsApp verification codes via SMS when you did not request them",
+      "Friends or family reporting that 'you' are messaging them asking for money urgently"
+    ],
+    "what_to_do": [
+      "Never dial USSD codes provided by strangers over the phone.",
+      "Enable Two-Step Verification in your WhatsApp settings immediately.",
+      "If you suspect your calls are forwarded, check your phone's call settings and disable call forwarding.",
+      "If your account is hijacked, reinstall WhatsApp, request a new OTP via SMS, and log the scammer out."
+    ],
+    "reported_cases": 8800,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["WhatsApp", "hijacking", "call forwarding", "OTP", "impersonation"]
+  },
+  {
+    "id": "26",
+    "slug": "fastag-kyc-scam",
+    "title": "FASTag KYC Block Scam",
+    "category": "Phishing",
+    "severity": "medium",
+    "short_description": "Fraudsters send SMS alerts claiming your FASTag will be blocked unless you immediately update your KYC via a malicious link.",
+    "how_it_works": "You receive an SMS warning that your vehicle's FASTag wallet has been suspended due to incomplete KYC documentation. The message contains a link that looks like the official NHAI or bank portal. Once you click it, you are taken to a fake website that asks for your mobile number, vehicle registration number, and OTP to log in. In reality, the scammers use these details to access your actual banking portal or mobile wallet and drain the linked account.",
+    "red_flags": [
+      "SMS alerts from regular 10-digit mobile numbers instead of verified sender IDs",
+      "Links that do not belong to your specific bank or the official IHMCL website",
+      "Requests to enter your debit card details or UPI PIN to verify your FASTag identity",
+      "Urgent threats of heavy penalties at toll plazas if you don't act within 24 hours"
+    ],
+    "what_to_do": [
+      "Do not click links in SMS messages regarding FASTag updates.",
+      "Check your FASTag status only through your bank's official mobile app or the My FASTag app.",
+      "If you entered your details, immediately contact your bank to secure your account.",
+      "Report the malicious sender number to the Chakshu portal."
+    ],
+    "reported_cases": 3200,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["FASTag", "KYC", "toll", "phishing", "SMS", "vehicle"]
+  },
+  {
+    "id": "27",
+    "slug": "matrimonial-fraud",
+    "title": "Matrimonial Site Fraud",
+    "category": "Romance",
+    "severity": "high",
+    "short_description": "Scammers create fake profiles on matrimonial sites, build trust, and then extort money claiming customs issues with imported gifts.",
+    "how_it_works": "Scammers target individuals on popular Indian matrimonial websites using profiles of well-educated NRIs, doctors, or engineers. They quickly move the conversation to WhatsApp and build trust by discussing marriage plans with your parents. After a few weeks, they claim they are flying to India to meet you or are sending expensive gifts like gold jewelry or iPhones. Shortly after, you receive a call from someone posing as a Customs Officer claiming your partner or their parcel has been detained at the airport due to unpaid taxes. They demand heavy penalty fees to release them.",
+    "red_flags": [
+      "Profiles that look flawless but the person refuses to do a live video call",
+      "Rushing marriage plans without meeting you or your family in person",
+      "Claims of sending expensive gifts from abroad without your consent",
+      "Unexpected calls from individuals claiming to be airport customs or police",
+      "Requests to pay customs clearance fees into a personal saving account"
+    ],
+    "what_to_do": [
+      "Never pay customs duty or clearance fees for gifts sent by someone you met online.",
+      "Official customs departments do not ask for payments via personal UPI IDs or bank transfers.",
+      "Report the fake profile to the matrimonial website immediately.",
+      "Cut off all communication and block the numbers.",
+      "File a cybercrime complaint if you have transferred any money."
+    ],
+    "reported_cases": 4500,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["matrimonial", "marriage", "customs", "extortion", "NRI", "gifts"]
+  },
+  {
+    "id": "28",
+    "slug": "rental-accommodation-scam",
+    "title": "Fake Flat/PG Rental Scam",
+    "category": "E-Commerce",
+    "severity": "medium",
+    "short_description": "Fake landlords post attractive property listings online and demand a booking token via UPI before allowing you to view the property.",
+    "how_it_works": "Scammers post listings for fully furnished apartments or PGs in prime locations on platforms like NoBroker, MagicBricks, or Facebook Groups at incredibly low rents. When you contact them, they claim to be military personnel or out of town on urgent business. They say there is high demand for the property and insist you transfer a token advance of 2000 to 5000 rupees via UPI to lock the deal and get the gate pass for the society. Once you pay, they either block your number or ask for more money as a security deposit. The property either does not exist or belongs to someone else.",
+    "red_flags": [
+      "Rent prices that are significantly lower than the market rate for the area",
+      "Landlords claiming to be in the army and sending photos of ID cards to build trust",
+      "Refusal to let you visit the property unless a booking amount is paid first",
+      "Demanding payment through UPI instead of a formal bank transfer with an agreement",
+      "Creating artificial urgency by saying another tenant is ready to pay right now"
+    ],
+    "what_to_do": [
+      "Never pay any token amount, deposit, or rent without physically visiting the property.",
+      "Verify the identity of the landlord and ask for proof of ownership like an electricity bill.",
+      "Do not trust photos of military ID cards sent over WhatsApp.",
+      "Report the fraudulent listing to the real estate platform immediately."
+    ],
+    "reported_cases": 5800,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["rental", "PG", "flat", "advance fee", "real estate", "NoBroker"]
+  },
+  {
+    "id": "29",
+    "slug": "income-tax-refund-scam",
+    "title": "Fake Tax Refund Scam",
+    "category": "Phishing",
+    "severity": "medium",
+    "short_description": "Scammers send SMS alerts claiming your income tax refund has been approved and ask you to update your bank details via a malicious link.",
+    "how_it_works": "During tax filing season, you receive an SMS or email that appears to be from the Income Tax Department. It states that a refund of a specific amount has been approved for your PAN, but your bank details are incorrect. It provides a link to an e-filing portal to update your account number. The website is a sophisticated clone of the actual government portal. When you enter your NetBanking credentials or debit card details to receive the refund, the scammers capture the data and empty your bank account.",
+    "red_flags": [
+      "Messages containing links that do not end exactly in incometax.gov.in",
+      "SMS alerts from 10-digit mobile numbers instead of verified IDs like ITDEPT",
+      "Requests to verify your identity by entering your ATM PIN or NetBanking password",
+      "Urgent language claiming the refund will expire if not claimed within 24 hours"
+    ],
+    "what_to_do": [
+      "Never click on links in SMS or email regarding income tax refunds.",
+      "Always log in directly to the official incometax.gov.in portal to check your refund status.",
+      "Remember that the Income Tax Department never asks for your PIN or password.",
+      "Report phishing messages to webmanager@incometax.gov.in and the cyber police."
+    ],
+    "reported_cases": 2400,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["income tax", "refund", "ITR", "phishing", "bank details", "PAN"]
+  },
+  {
+    "id": "30",
+    "slug": "overseas-visa-scam",
+    "title": "Overseas Job and Visa Fraud",
+    "category": "Employment",
+    "severity": "high",
+    "short_description": "Fake immigration consultants promise guaranteed work visas for countries like Canada or the UK, charging massive upfront processing fees.",
+    "how_it_works": "Fraudulent travel agencies and immigration consultants run ads on social media offering guaranteed jobs and work visas for the UK, Canada, Australia, or Gulf countries. They conduct fake interviews and provide forged offer letters from foreign companies. To process the visa, they demand exorbitant fees ranging from 1 to 10 lakh rupees for medical tests, embassy fees, and travel insurance. After collecting the money over several months, the agency shuts down its office, disables its website, and disappears entirely.",
+    "red_flags": [
+      "Agencies guaranteeing a work visa since only embassies can issue visas",
+      "Offers of high-paying jobs abroad without requiring you to clear formal interviews",
+      "Demands to pay massive visa fees into personal bank accounts instead of embassy portals",
+      "Agencies that are not registered with the Ministry of External Affairs",
+      "Providing visa approval letters that have grammatical errors or low-quality logos"
+    ],
+    "what_to_do": [
+      "Verify the credibility of the recruiting agent on the Ministry of External Affairs eMigrate portal.",
+      "Never pay cash for visa processing to unofficial agents.",
+      "Cross-check job offer letters directly with the foreign company's HR department.",
+      "Apply for visas directly through official embassy websites or authorized centers like VFS Global.",
+      "File a police complaint against the fraudulent agency with all payment receipts."
+    ],
+    "reported_cases": 3900,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "visa",
+      "overseas",
+      "immigration",
+      "Canada",
+      "UK",
+      "jobs",
+      "travel"
+    ]
+  },
+  {
+    "id": "31",
+    "slug": "pension-update-scam",
+    "title": "Elderly Pension / Jeevan Pramaan Scam",
+    "category": "Identity Theft",
+    "severity": "high",
+    "short_description": "Scammers call elderly pensioners claiming their life certificate has expired, tricking them into sharing OTPs to drain their accounts.",
+    "how_it_works": "Scammers target senior citizens who receive government pensions. They call pretending to be officers from the Treasury Department or the pensioner's bank. They state that the pensioner's annual Life Certificate, known as Jeevan Pramaan, has not been updated and their pension will be stopped immediately. They offer to update it digitally over the phone to save the elderly person a trip to the bank. They then trigger a password reset on the pensioner's bank account and ask the senior citizen to share the OTP they just received to complete the certificate update.",
+    "red_flags": [
+      "Calls from individuals claiming to be bank managers asking to process Jeevan Pramaan over the phone",
+      "Threats that the monthly pension will be stopped by evening if an OTP is not shared",
+      "Requests to download remote desktop apps to help fill out the pension form",
+      "Being asked to share debit card numbers or CVVs for verification"
+    ],
+    "what_to_do": [
+      "Never share OTPs with anyone claiming to call from the bank or treasury.",
+      "Inform elderly family members about this specific scam to keep them prepared.",
+      "Submit Life Certificates only through the official Jeevan Pramaan portal, post offices, or bank branches.",
+      "If bank details are compromised, block the account immediately by calling the bank."
+    ],
+    "reported_cases": 2100,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "pension",
+      "elderly",
+      "Jeevan Pramaan",
+      "life certificate",
+      "OTP",
+      "bank"
+    ]
+  },
+  {
+    "id": "32",
+    "slug": "data-entry-deposit-scam",
+    "title": "Data Entry Penalty Scam",
+    "category": "Employment",
+    "severity": "medium",
+    "short_description": "Fake companies offer typing jobs but demand security deposits, then extort penalty fees by claiming the work is full of errors.",
+    "how_it_works": "You find an ad for simple offline data entry, captcha typing, or form-filling jobs that pay well for working from home. The company asks you to sign an online contract and pay a refundable security deposit to get the software. After you spend days completing the typing work, you submit it. The company intentionally fails your work, claiming it falls below their 90 percent accuracy rule. They refuse to pay you, keep your deposit, and then send fake legal notices from a lawyer demanding you pay a penalty fee for breach of contract, threatening court action.",
+    "red_flags": [
+      "Jobs that require you to pay a security deposit for software or training materials",
+      "Extremely strict and unrealistic accuracy guidelines hidden in the contract",
+      "Companies that have no physical office address or verifiable reviews",
+      "Receiving legal notices via WhatsApp or email demanding immediate penalty payments",
+      "Threats of police complaints if you resign or refuse to pay the penalty"
+    ],
+    "what_to_do": [
+      "Never pay a security deposit for a data entry or typing job.",
+      "Ignore fake legal notices sent via WhatsApp as they have no legal standing.",
+      "Do not pay any penalty or cancellation fees to these fraudulent companies.",
+      "Block their numbers and report the website to cyber authorities."
+    ],
+    "reported_cases": 4300,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "data entry",
+      "typing",
+      "work from home",
+      "penalty",
+      "legal notice",
+      "deposit"
+    ]
+  },
+  {
+    "id": "33",
+    "slug": "fake-travel-booking",
+    "title": "Fake Flight and Holiday Package Scam",
+    "category": "E-Commerce",
+    "severity": "medium",
+    "short_description": "Fraudulent travel agents offer incredibly cheap flight tickets or tour packages, provide fake PNRs, and cancel right before departure.",
+    "how_it_works": "You search for cheap flights or holiday packages and find sponsored ads or Instagram pages offering massive discounts. You contact the agent, who asks for payment via UPI or bank transfer. They send you a seemingly valid PDF ticket with a PNR number. The PNR might even work on the airline's website initially because the scammer reserved the ticket without fully paying for it, or booked a refundable fare. Just hours before your trip, the scammer cancels the ticket, pockets the refund, and blocks your number, leaving you stranded at the airport.",
+    "red_flags": [
+      "Flight tickets priced significantly lower than major portals like MakeMyTrip or Goibibo",
+      "Travel agents who operate exclusively through WhatsApp and Instagram",
+      "Refusal to accept credit cards, demanding only direct bank transfers or UPI",
+      "The agency name does not match the bank account name you are asked to pay",
+      "Tickets that show unconfirmed status on the airline website"
+    ],
+    "what_to_do": [
+      "Always book flights directly through airline websites or highly reputed aggregators.",
+      "If booking through an agent, ensure they are IATA certified.",
+      "Check the PNR status on the official airline website immediately after receiving the ticket.",
+      "Use credit cards for travel bookings as they offer better fraud protection and chargeback options."
+    ],
+    "reported_cases": 2600,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["travel", "flight", "holiday", "booking", "PNR", "agency"]
+  },
+  {
+    "id": "34",
+    "slug": "credit-card-limit-scam",
+    "title": "Credit Card Limit Increase Scam",
+    "category": "Phishing",
+    "severity": "high",
+    "short_description": "Scammers call offering to make your credit card lifetime free or increase your limit, extracting your card details and OTP.",
+    "how_it_works": "You receive a call from someone who speaks fluent English or Hindi, claiming to be from your bank's credit card division. They inform you that due to your good payment history, you are eligible for a massive limit increase, or that your card is being converted to lifetime free. To process this upgrade, they ask you to verify your card details. Once you share your 16-digit number and CVV, they initiate a transaction and ask you for the OTP, claiming it is an authorization code to activate the new limit. Sharing it leads to instant financial loss.",
+    "red_flags": [
+      "Callers asking for your complete 16-digit card number and CVV",
+      "Being asked to share an OTP over the phone to activate a service",
+      "The caller insists the upgrade can only be done right now on this call",
+      "Receiving an OTP message where the text clearly says it is for a purchase, not an upgrade"
+    ],
+    "what_to_do": [
+      "Disconnect the call immediately if anyone asks for your CVV or OTP.",
+      "Manage your credit card limit directly through your bank's official mobile app.",
+      "Remember that banks never call to ask for OTPs to upgrade your services.",
+      "If you shared your details, call your bank's emergency helpline to block the card."
+    ],
+    "reported_cases": 5100,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "credit card",
+      "limit increase",
+      "lifetime free",
+      "OTP",
+      "bank fraud"
+    ]
+  },
+  {
+    "id": "35",
+    "slug": "social-media-impersonation",
+    "title": "Social Media Friend Impersonation",
+    "category": "Identity Theft",
+    "severity": "medium",
+    "short_description": "Hackers clone or steal a friend's social media account and message you urgently asking for money due to a fabricated emergency.",
+    "how_it_works": "Scammers duplicate a friend's Facebook or Instagram account by stealing their profile picture and name, or they hack the actual account. They send you a direct message claiming they are in a desperate situation like an accident, a hospital emergency, or their wallet was stolen while traveling. They ask you to quickly transfer money via GPay or Paytm to a specific number, promising to return it by tomorrow. Because the message appears to come from someone you trust, victims often transfer the money without a second thought.",
+    "red_flags": [
+      "Sudden requests for money via direct message from friends or family",
+      "The friend refuses to take a phone call to explain the situation",
+      "The UPI name on the payment app does not match your friend's real name",
+      "The grammar or typing style is completely different from how your friend usually speaks",
+      "Receiving a friend request from someone you are already friends with on the platform"
+    ],
+    "what_to_do": [
+      "Always call the person on their regular phone number to verify the emergency before sending money.",
+      "Check the UPI name carefully before authorizing any payment.",
+      "Report the fake or hacked profile to the social media platform.",
+      "Post a status alerting your mutual friends that the account is compromised."
+    ],
+    "reported_cases": 6300,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "social media",
+      "impersonation",
+      "emergency",
+      "Facebook",
+      "Instagram",
+      "UPI"
+    ]
+  },
+  {
+    "id": "36",
+    "slug": "fake-restaurant-booking",
+    "title": "Fake Restaurant Booking Scam",
+    "category": "Phishing",
+    "severity": "medium",
+    "short_description": "Scammers manipulate Google Maps listings for popular restaurants, answering calls to collect fake table reservation deposits.",
+    "how_it_works": "Scammers use the suggest an edit feature on Google Maps to change the contact numbers of famous restaurants, pubs, or bakeries to their own numbers. When you search for the venue and call to book a table or place an order, the scammer answers professionally. They tell you the venue is fully booked but they can reserve a table if you pay an advance deposit of 1000 rupees. They send a payment link or a UPI ID. When you arrive at the restaurant, the staff has no record of your booking, and the scammer's number is switched off.",
+    "red_flags": [
+      "Restaurants demanding a table reservation fee via an unverified UPI link",
+      "The person on the phone sending a payment link that asks you to enter your UPI PIN",
+      "Mobile numbers listed on Google Maps that do not match the numbers on the restaurant's official social media pages",
+      "The caller insists on immediate payment to hold the table"
+    ],
+    "what_to_do": [
+      "Verify restaurant contact numbers through their official Instagram page or Zomato/Swiggy listings.",
+      "Most legitimate restaurants do not ask for advance reservation fees via UPI.",
+      "Never click on unknown payment links sent via SMS or WhatsApp to secure a booking.",
+      "Report the incorrect number on Google Maps to get it removed."
+    ],
+    "reported_cases": 1800,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "restaurant",
+      "booking",
+      "Google Maps",
+      "reservation",
+      "UPI",
+      "fake number"
+    ]
+  },
+  {
+    "id": "37",
+    "slug": "mule-account-scam",
+    "title": "Bank Account Renting / Money Mule",
+    "category": "Financial",
+    "severity": "high",
+    "short_description": "Scammers offer you money to rent your bank account, which they then use to route stolen funds, making you the primary suspect.",
+    "how_it_works": "You see an ad on Telegram or receive a message offering 10,000 to 20,000 rupees a month simply for renting out your unused bank account, debit card, or UPI credentials. The scammers claim they need it for a gaming business or cryptocurrency trading. In reality, they use your account to receive funds stolen from victims of other cybercrimes like phishing or loan app scams. When the police investigate the fraud, the money trail leads directly to your bank account. You get arrested as a money mule while the mastermind remains hidden.",
+    "red_flags": [
+      "Offers of easy money in exchange for your ATM card, PIN, or net banking passwords",
+      "Strangers asking to transfer money into your account and have you withdraw it as cash for them",
+      "Agencies asking you to open a new corporate bank account and hand over the welcome kit",
+      "Unexpected large deposits in your bank account from unknown sources"
+    ],
+    "what_to_do": [
+      "Never share your bank account details, ATM card, or passwords with anyone.",
+      "Understand that allowing others to use your bank account for illegal activities is a criminal offense.",
+      "If you receive money by mistake, ask the bank to reverse it rather than transferring it to a third party yourself.",
+      "Report anyone asking to rent accounts to the local police."
+    ],
+    "reported_cases": 3400,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "money mule",
+      "bank account",
+      "renting",
+      "laundering",
+      "illegal",
+      "arrest"
+    ]
+  },
+  {
+    "id": "38",
+    "slug": "fake-charity-scam",
+    "title": "Fake Charity and Medical Donation Scam",
+    "category": "E-Commerce",
+    "severity": "medium",
+    "short_description": "Fraudsters create emotional campaigns for fake medical emergencies or disaster relief to collect donations into personal accounts.",
+    "how_it_works": "Scammers steal photos of sick children, injured animals, or disaster victims and run highly emotional sponsored ads on Facebook and Instagram. The posts beg for urgent financial help to pay for a life-saving surgery or food. They provide a UPI number or a link to an unverified crowdfunding page. Generous people donate thinking they are saving a life, but the money goes directly into the scammer's pocket. These campaigns often spike during natural disasters or major festivals.",
+    "red_flags": [
+      "Fundraising ads with heavy emotional manipulation but very few verifiable medical documents",
+      "Requests to donate directly to a personal UPI ID rather than a registered NGO or hospital account",
+      "Campaigns that cannot be found on reputed crowdfunding platforms like Ketto or Milaap",
+      "Pages that disable comments on their ads so people cannot call out the scam"
+    ],
+    "what_to_do": [
+      "Always verify the authenticity of a campaign before donating.",
+      "Donate through registered NGOs, recognized crowdfunding platforms, or directly to hospital billing accounts.",
+      "Check if the NGO has a valid 80G tax exemption certificate.",
+      "Report fake donation ads to the social media platform."
+    ],
+    "reported_cases": 2200,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": ["charity", "donation", "medical", "fake ad", "social media", "NGO"]
+  },
+  {
+    "id": "39",
+    "slug": "public-wifi-theft",
+    "title": "Public Wi-Fi / Evil Twin Scam",
+    "category": "Identity Theft",
+    "severity": "high",
+    "short_description": "Hackers set up fake free Wi-Fi networks in cafes or airports to intercept your traffic and steal login credentials.",
+    "how_it_works": "While waiting at an airport, hotel, or cafe, you search for free Wi-Fi and connect to a network named something like Free Airport Wi-Fi or Cafe Guest. This is actually a malicious hotspot set up by a hacker sitting nearby using a portable router, known as an Evil Twin attack. Once you connect, the hacker can intercept unencrypted traffic. If the network prompts you to install an update or log in using your social media or banking details to access the internet, they capture your passwords instantly.",
+    "red_flags": [
+      "Unsecured Wi-Fi networks in public places that don't require a password to join",
+      "Networks with names very similar to the official venue but slightly misspelled",
+      "A pop-up page asking you to download a security certificate or app to browse",
+      "Warnings from your browser that the website you are visiting is not secure"
+    ],
+    "what_to_do": [
+      "Avoid using public Wi-Fi for banking, shopping, or accessing sensitive information.",
+      "Always use a Virtual Private Network to encrypt your data on public networks.",
+      "Ask the staff for the exact name of the official Wi-Fi network before connecting.",
+      "Turn off auto-connect features on your phone so it doesn't join unknown networks automatically."
+    ],
+    "reported_cases": 1100,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "Wi-Fi",
+      "hacker",
+      "evil twin",
+      "public network",
+      "interception",
+      "passwords"
+    ]
+  },
+  {
+    "id": "40",
+    "slug": "medical-emergency-scam",
+    "title": "Fake Medical Supply Scam",
+    "category": "E-Commerce",
+    "severity": "high",
+    "short_description": "Scammers exploit families in medical crises by offering rare medicines or blood, taking advance payments, and disappearing.",
+    "how_it_works": "When a family is desperately searching for rare blood types, oxygen cylinders, or critical medicines, they often post requests on X or Facebook with their phone numbers. Scammers monitor these posts and call the family, claiming they run a pharmacy or a blood bank and have the exact item in stock. Because the situation is critical, they ask for full or partial payment upfront via UPI to reserve the item or pay for ambulance delivery. Once the distressed family pays, the scammer stops answering calls, leaving the patient in danger.",
+    "red_flags": [
+      "Callers responding to social media SOS posts demanding advance payment",
+      "Refusal to share a live location or physical address of the pharmacy or blood bank",
+      "Insisting that the delivery driver has already left but needs fuel money via UPI",
+      "Prices quoted being significantly higher than market rates due to emergency demand"
+    ],
+    "what_to_do": [
+      "Never pay in advance for medical supplies arranged through strangers online.",
+      "Insist on paying cash on delivery only after inspecting the medicine or equipment.",
+      "Verify the caller's identity by asking for the pharmacy license or checking their number on truecaller.",
+      "Rely on established hospital networks, official helplines, or registered blood banks during emergencies."
+    ],
+    "reported_cases": 2900,
+    "source_link": "https://cybercrime.gov.in",
+    "tags": [
+      "medical",
+      "emergency",
+      "blood bank",
+      "medicine",
+      "advance fee",
+      "extortion"
+    ]
   }
 ]
