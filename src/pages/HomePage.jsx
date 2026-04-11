@@ -1,7 +1,8 @@
-import HeroSection from '../components/sections/HeroSection'
-import ScamGrid from '../components/sections/ScamGrid'
-import SpotTheScam from '../components/sections/SpotTheScam'
-import LatestBlogs from '../components/sections/LatestBlogs'
+import HeroSection from '../components/sections/HeroSection';
+import ScamGrid from '../components/sections/ScamGrid';
+import SpotTheScam from '../components/sections/SpotTheScam';
+import CommunityReports from '../components/sections/CommunityReports';
+import LatestBlogs from '../components/sections/LatestBlogs';
 
 export default function HomePage() {
   return (
@@ -9,7 +10,8 @@ export default function HomePage() {
       <HeroSection />
       <ScamGrid showTitle={true} showSearch={false} />
       <SpotTheScam />
+      <CommunityReports />
       <LatestBlogs />
     </>
-  )
+  );
 }

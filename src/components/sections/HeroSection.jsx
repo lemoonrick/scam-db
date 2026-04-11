@@ -1,12 +1,12 @@
-import { motion } from 'framer-motion'
-import SearchBar from '../ui/SearchBar'
-import './HeroSection.css'
+import { motion } from 'framer-motion';
+import SearchBar from '../ui/SearchBar';
+import './HeroSection.css';
 
 const STATS = [
   { number: '15+', label: 'Scam types documented' },
   { number: '46K+', label: 'Reports tracked' },
   { number: '1930', label: 'Helpline number' },
-]
+];
 
 export default function HeroSection() {
   return (
@@ -31,7 +31,7 @@ export default function HeroSection() {
             transition={{ duration: 0.4, delay: 0.1 }}
           >
             <span className="hero__badge-dot" />
-            India's Free Scam Awareness Database
+            Free Scam Awareness Database
           </motion.div>
 
           <motion.h1
@@ -51,7 +51,7 @@ export default function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.25 }}
           >
-            Search our database of scams targeting Indians. Learn how they work,
+            Search our database of scams targeting people. Learn how they work,
             spot the red flags, and know exactly what to do if you're targeted.
           </motion.p>
 
@@ -80,5 +80,5 @@ export default function HeroSection() {
         </motion.div>
       </div>
     </section>
-  )
+  );
 }

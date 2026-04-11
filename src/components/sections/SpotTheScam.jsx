@@ -28,6 +28,15 @@ export default function SpotTheScam() {
           <p className="spot__subtitle">
             Put your scam-detection skills to the test. Real scenarios, real tactics — see if you can tell what's genuine from what's fraud.
           </p>
+          <a
+            href={EMBED_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="spot__launch-btn"
+          >
+            <i className="fa-solid fa-arrow-up-right-from-square" />
+            Open full app
+          </a>
         </motion.div>
 
         <motion.div
@@ -49,7 +58,6 @@ export default function SpotTheScam() {
             className={`spot__iframe ${loaded ? 'spot__iframe--loaded' : ''}`}
             title="Spot the Scam — Interactive Quiz"
             onLoad={() => setLoaded(true)}
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media"
             loading="lazy"
           />
         </motion.div>
